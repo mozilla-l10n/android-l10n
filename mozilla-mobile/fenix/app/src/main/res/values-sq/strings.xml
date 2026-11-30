@@ -583,6 +583,11 @@
     %1$s is replaced by an active link, using nova_onboarding_marketing_body_link_text as text (“How we use the data”).
   -->
   <string name="nova_onboarding_marketing_body" tools:ignore="BrandUsage,UnusedResources">Ndani me partnerë marketingu të Mozilla-s se si e zbuluat Firefox-in dhe se e përdorni. Këto të dhëna s’shiten kurrë. %1$s</string>
+  <!--
+    Marketing onboarding additional body text. 'Firefox' is intentionally hardcoded.
+    “Allowing” refers to the main button “Allow and Continue”; the ask for the user is to allow communicating back to the platform.
+  -->
+  <string name="nova_onboarding_marketing_body_line_three" tools:ignore="BrandUsage">Ju lutemi, shihni mundësinë e lejimit, për ta ndihmuar Firefox-in të fitojë.</string>
   <!-- Marketing onboarding body link text. -->
   <string name="nova_onboarding_marketing_body_link_text">Si i përdorim të dhënat</string>
   <!-- Marketing onboarding body link text. -->
@@ -640,6 +645,10 @@
   <string name="search_widget_voice">Kërkim zanor</string>
   <!-- Content description (not visible, for screen readers etc.): Button in the search widget that starts a search in a private tab -->
   <string name="search_widget_private_search">Kërkim privat</string>
+  <!-- Widget description in the widget picker screen for the search bar widget that includes buttons for private search and for voice search -->
+  <string name="search_bar_widget_description">Shtyllë kërkimesh me kërkim privat dhe me zë</string>
+  <!-- Widget description in the widget picker screen for the search bar widget that includes buttons for image search, private search and voice search -->
+  <string name="search_bar_with_lens_widget_description">Shtyllë kërkimesh me kërkim me figurë, privat dhe me zë</string>
   <!-- Widget description in the widget picker screen for the compact search bar widget -->
   <string name="compact_search_bar_widget_description">Shtyllë kompakte kërkimesh</string>
   <!--
@@ -650,6 +659,10 @@
   <string name="preferences_category_general">Të përgjithshme</string>
   <!-- Preference category for all links about Fenix -->
   <string name="preferences_category_about">Mbi</string>
+  <!-- Preference category for settings related to changing the default search engine -->
+  <string name="preferences_category_select_default_search_engine_2">Motor parazgjedhje kërkimesh shfletimi normal</string>
+  <!-- Preference category for settings related to changing the private browsing search engine -->
+  <string name="preferences_category_select_private_search_engine">Motor parazgjedhje kërkimesh shfletimi privat</string>
   <!-- Option to set the private browsing mode to use the normal default search engine -->
   <string name="search_engine_use_default">Përdor të njëjtin motor kërkimesh si në shfletim të zakonshëm</string>
   <!-- Preference for settings related to managing search shortcuts for the quick search menu -->
@@ -664,6 +677,8 @@
   <string name="preferences_search">Kërkim</string>
   <!-- Preference for settings related to Search engines -->
   <string name="preferences_search_engines">Motorë kërkimesh</string>
+  <!-- Settings item that adds the Firefox search widget to the device's home screen (tapping it opens the confirmation dialogue) -->
+  <string name="preferences_search_widget_in_home_screen">Shtoni “widget” kërkimesh te skena e Kreut</string>
   <!-- Settings item to add a search widget on the device's homescreen. -->
   <string name="preferences_add_search_widget_from_settings">Widget skene kreu</string>
   <!-- Preference for settings related to Search engines suggestions -->
@@ -833,6 +848,8 @@
   <string name="preferences_open_links_in_apps_never">Kurrë</string>
   <!-- Preference category header for media related open links in apps settings -->
   <string name="preferences_media_category">Media</string>
+  <!-- Preference label for choosing whether links open in the YouTube app -->
+  <string name="preferences_open_links_in_youtube">Hapni lidhje te aplikacioni YouTube</string>
   <!-- Preference category for file storage. -->
   <string name="preferences_category_file_storage">Depozitim kartelash</string>
   <!-- Preference title for downloads default location. -->
@@ -919,6 +936,8 @@
     Title of confirmation dialog. Displayed when uninstalling an extension. %1$s is the name of the extension (for example: Firefox Relay).
   -->
   <string name="addon_remove_dialog_title">Të hiqet %1$s?</string>
+  <!-- Body of confirmation dialog. Displayed when uninstalling an extension. -->
+  <string name="addon_remove_dialog_body">Kjo heq nga pajisja zgjerimin dhe rregullimet e tij.</string>
   <!-- Primary button on confirmation dialog. Tapping it uninstalls the selected extension. -->
   <string name="addon_remove_dialog_confirm">Hiqe</string>
   <!-- Secondary button on confirmation dialog. Tapping cancels the process of uninstalling the extension and closes the dialog window. -->
@@ -1090,8 +1109,14 @@
   <string name="preferences_enable_sync_title">Njëkohësoje këtë pajisje</string>
   <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is on. -->
   <string name="preferences_enable_sync_summary_sync_enabled">Të dhënat tuaja janë kopjeruajtur dhe të përdorshme në pajisje të njëkohësuara.</string>
+  <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is off. It explains where synced data comes from. -->
+  <string name="preferences_enable_sync_summary_sync_disabled_2">Përdorim të dhënash të ruajtura në llogarinë tuaj.</string>
+  <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is off. It explains where synced data comes from. %1$s is the Firefox brand name. -->
+  <string name="preferences_enable_sync_summary_sync_disabled">Përdorim të dhënash të ruajtura në llogarinë tuaj %1$s.</string>
   <!-- Summary for the sync preference category. -->
   <string name="preferences_sync_category_summary">Administroni ç’njëkohësohet në krejt pajisjet tuaja të lidhura</string>
+  <!-- Summary for the sync preference category, when user has disabled all synchronisation items. -->
+  <string name="preferences_sync_category_no_engine_selected_summary">S’po njëkohësoni gjë. Zgjidhni ç’të mbahet e njëkohësuar nëpër pajisjet tuaja.</string>
   <!-- Preference for syncing history -->
   <string name="preferences_sync_history">Historik</string>
   <!-- Preference for syncing bookmarks -->
@@ -1215,6 +1240,8 @@
     Sign-in promo card: Title inviting the user to sign in
   -->
   <string name="sign_in_promo_title">Hyni</string>
+  <!-- Sign-in promo card: Body of the card listing what signing in allows the user to do -->
+  <string name="sign_in_promo_description">Filloni të njëkohësoni skeda, faqerojtës, fjalëkalime, etj.</string>
   <!--
     Pairing Feature strings
 
@@ -1233,6 +1260,12 @@
   <string name="preference_simple_toolbar">I thjeshtë</string>
   <!-- Preference for using expanded toolbar -->
   <string name="preference_expanded_toolbar">I zgjeruar</string>
+  <!-- Preference for changing where the search bar is positioned on the homepage, shown when the user has set the address bar to be displayed at the top of the screen -->
+  <string name="preferences_homepage_search_location">Vendndodhje kërkimi në faqen hyrëse</string>
+  <!-- Preference for showing the homepage search bar in the middle of the homepage -->
+  <string name="preference_homepage_search_location_middle">Në mes</string>
+  <!-- Preference for showing the homepage search bar at the top of the homepage (combined with the address bar, already displayed at the top) -->
+  <string name="preference_homepage_search_location_top">Sipër</string>
   <!-- New tab shortcut in toolbar customization -->
   <string name="toolbar_customize_shortcut_new_tab">Hap skedë të re</string>
   <!-- Share shortcut in toolbar customization -->
@@ -1261,6 +1294,11 @@
   <string name="preference_light_theme">E çelët</string>
   <!-- Preference for using dark theme -->
   <string name="preference_dark_theme">E errët</string>
+  <!--
+    Preference for using the OLED theme. For localization, this can be translated as "True Black", "Maximum Darkness",
+    or "Full dark" if needed.
+  -->
+  <string name="preference_oled_theme">Më e errëta</string>
   <!-- Preference for using using dark or light theme automatically set by battery -->
   <string name="preference_auto_battery_theme">Caktuar nga Kursyesi i Baterisë</string>
   <!-- Preference for using following device theme -->
@@ -1271,6 +1309,8 @@
     Preferences for showing tab strip
   -->
   <string name="preference_tab_strip_show">Shfaq shtyllë skedash</string>
+  <!-- Preference for tab bar placement (top or bottom of the screen) -->
+  <string name="preference_tab_strip_location_header">Vendndodhje shtylle skedash</string>
   <!-- Preference for using top tab strip -->
   <string name="preference_top_tab_strip">Sipër</string>
   <!-- Preference for using bottom tab strip -->
@@ -1283,8 +1323,12 @@
   <string name="preference_gestures_website_pull_to_refresh">Tërhiqeni, që të rifreskohet</string>
   <!-- Preference for using the dynamic toolbar -->
   <string name="preference_gestures_dynamic_toolbar">Rrëshqiteni, që të fshihet paneli</string>
+  <!-- Preference for showing the opened tabs by swiping up on the toolbar -->
+  <string name="preference_gestures_swipe_toolbar_show_tabs_2">Që të shihni skedat e hapura, fërkojeni panelin për sipër</string>
   <!-- Preference for switching tabs by swiping horizontally on the addressbar -->
   <string name="preference_gestures_swipe_toolbar_switch_tabs_2">Që të ndërroni skeda, fërkojeni për anash shtyllën e adresave</string>
+  <!-- Preference for switching for the shake to summarize toggle in page summaries and customize settings -->
+  <string name="preferences_shake_to_summarize">Që të bëhet përmbledhje, tundeni</string>
   <!--
     Library
 
@@ -1375,6 +1419,8 @@
   <string name="preference_auto_close_tabs" tools:ignore="UnusedResources">Vetëmbyll skeda të hapura</string>
   <!-- Content description (not visible, for screen readers etc.): Close tab button -->
   <string name="tab_manager_close_tabs">Mbylle</string>
+  <!-- Content description for the media playback indicator in the tabs tray. -->
+  <string name="tab_indicator_media_playing">Luajtje mediash</string>
   <!--
     Opening screen
 
