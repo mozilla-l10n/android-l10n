@@ -2718,6 +2718,8 @@
   <string name="sign_out_confirmation_message_2">%s-i do të reshtë së njëkohësuari me llogarinë tuaj, por nuk do të fshihet ndonjë nga të dhënat e shfletimeve tuaja në këtë pajisje.</string>
   <!-- Title of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_title">Të dilet nga llogaria juaj?</string>
+  <!-- Body of the confirmation dialog shown when the user signs out of their account -->
+  <string name="sign_out_dialog_message">Të dhënat e njëkohësuara mbeten të ruajtura në llogarinë tuaj.</string>
   <!-- Text for the primary action button of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_confirm_button">Dilni</string>
   <!-- Option to continue signing out of account shown in confirmation dialog to sign out of account -->
@@ -2749,6 +2751,8 @@
   </plurals>
   <!-- Text shown on the trackers blocked card when no trackers have been blocked yet -->
   <string name="trackers_blocked_empty">Jeni i mbrojtur</string>
+  <!-- Text shown below the trackers blocked card with typing animation -->
+  <string name="help_catch_trackers">Ndihmoni të kapen gjurmues</string>
   <!-- Preference for enhanced tracking protection for the standard protection settings -->
   <string name="preference_enhanced_tracking_protection_standard_default_1">Standarde (parazgjedhje)</string>
   <!-- Preference description for enhanced tracking protection for the standard protection settings -->
@@ -3150,10 +3154,39 @@
   <string name="ip_protection_learn_more">Mësoni më tepër</string>
   <!-- Label for the monthly data allowance section on the browser VPN settings screen -->
   <string name="ip_protection_data_limit_label">Kufi mujor të dhënash</string>
+  <!--
+    Title for the VPN data reset upsell card that is shown when a user is using VPN without a Firefox account and their data gets refreshed.
+    %1$s is the data limit in gigabytes that they are allowed to use without an account (e.g 50)
+  -->
+  <string name="ip_protection_settings_message_gpi_reset_upsell_title">%1$s GB VPN, të rifreskuara dhe gati për përdorim</string>
+  <!-- Message for the VPN data reset upsell card that is shown when a user is using VPN without a Firefox account, and their data gets refreshed. -->
+  <string name="ip_protection_settings_message_gpi_reset_upsell_message">Hapni VPN-në për një shtytje më tej të privatësisë, falas çdo muaj.</string>
   <!-- Accessibility description for the button that closes promotional banners or messages on the VPN settings screen (without triggering any effect) -->
   <string name="ip_protection_settings_message_dismiss">Hidhe tej</string>
+  <!--
+    Title for the VPN sign-in upsell message.
+    %1$s is the VPN data limit in gigabytes after signing in (for example, 50).
+  -->
+  <string name="ip_protection_settings_message_gpi_upsell_title">Rriteni kufirin tuaj të të dhënave VPN në %1$s GB</string>
   <!-- Action label for the VPN sign-in upsell message. -->
   <string name="ip_protection_settings_message_gpi_upsell_action">Hyni</string>
+  <!--
+    Data usage shown on the browser VPN settings screen.
+    %1$.1f is the data remaining in GB (for example "8.3"). The remaining amount and its unit are shown in bold; keep the <b> and </b> tags around them
+    %2$.1f is the total monthly allowance in GB (for example "50.0").
+  -->
+  <string name="ip_protection_data_limit_value_styled"><![CDATA[Edhe <b>%1$.1f GB</b> nga %2$.1f GB gjithsej]]></string>
+  <!--
+    Data usage shown on the browser VPN settings screen.
+    %1$.1f is the data remaining in GB (for example "8.3").
+    %2$.1f is the total monthly allowance in GB (for example "50.0").
+  -->
+  <string name="ip_protection_data_limit_value" tools:ignore="UnusedResources">Edhe %1$.1f GB nga %2$.1f GB gjithsej</string>
+  <!--
+    Text shown below the data usage bar describing when the monthly allowance resets.
+    %1$.0f is the total monthly data allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_data_reset_info">Rikthehet te %1$.0f GB ditën e parë të çdo muaji.</string>
   <!-- Header for the browser VPN `location` section -->
   <string name="ip_protection_location_section">Vendndodhje</string>
   <!-- Label for the recommended automatic location option on the browser VPN settings screen -->
@@ -3172,6 +3205,16 @@
   <string name="ip_protection_menu_try_vpn_cta">Provojeni falas</string>
   <!-- Content description for the chevron button that opens the browser VPN settings screen -->
   <string name="ip_protection_navigate_settings">Hap rregullime VPN-je</string>
+  <!--
+    Subtitle shown below the VPN label in menus when the monthly data allowance is exhausted.
+    %1$d is the total monthly allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_menu_limit_reached">U mbërrit në kufirin %1$d</string>
+  <!--
+    Error message shown on the browser VPN settings screen when the monthly data allowance is exhausted.
+    %1$d is the total monthly allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_data_limit_reached_description">Keni përdorur krejt %1$d GB të të dhënave tuaja VPN. Përdorimi do të rifillohet muajin që vjen.</string>
   <!-- Label shown next to the browser protection icon in the address bar when the browser VPN is active -->
   <string name="ip_protection_toolbar_pill_label">VPN on</string>
   <!-- Accessibility description for the browser VPN pill in the address bar when the VPN has been activated -->
@@ -4489,6 +4532,8 @@
     or a match status like "Full time").
   -->
   <string name="wrex_widget_match_content_description">%1$s kundër %2$s, %3$s</string>
+  <!-- Content description (for accessibility, not displayed) for teams which have not yet been determined in the match schedule. -->
+  <string name="wrex_widget_team_to_be_determined">Ekip për t’u përcaktuar</string>
   <!--
     Privacy notice homepage banner
 
@@ -4509,8 +4554,18 @@
   <string name="collections_migration_homepage_banner_title">Koleksionet tanimë janë grupe</string>
   <!-- Message shown on the collections to tab groups migration card on the homepage. -->
   <string name="collections_migration_homepage_card_message">Ka një rrugë më të thjeshtë për t’i mbajtur të sistemuara skedat tuaja</string>
+  <!-- Link text shown on the collections to tab groups migration card that opens the tab groups page in the tab manager. -->
+  <string name="collections_migration_homepage_card_link">Parje e grupeve të mi të skedave</string>
   <!-- Content description (not visible, for screen readers etc.) for the button that dismisses the collections to tab groups migration card. -->
   <string name="collections_migration_card_close_button_content_description">Mbylle</string>
+  <!-- Google Lens prototype related strings -->
+  <string name="preferences_debug_settings_google_lens_integration">Aktivizoni Integrim Google Lens-i</string>
+  <!-- Lens image search button content description -->
+  <string name="lens_search_content_description">Kërkoni me figurë</string>
+  <!-- Content description for the gallery picker button in the Lens camera screen -->
+  <string name="content_description_gallery">Zgjidhni prej galerie që të dërgohet te Google Lens</string>
+  <!-- Content description for the shutter button in the Lens camera screen -->
+  <string name="content_description_take_photo">Bëni foto dhe dërgojeni te Google Lens</string>
   <!-- Image context menu entry that sends the long-pressed image to Google Lens -->
   <string name="context_menu_open_image_with_google_lens">Kërkoni me Google Lens</string>
   <!-- Toast shown when the user denies the camera permission requested by the Lens camera screen -->
@@ -4525,20 +4580,32 @@
     user that the camera is being used to scan a QR code.
   -->
   <string name="lens_camera_title_qr">Kod QR</string>
+  <!-- Title for the Google Lens Search Settings page feature toggle -->
+  <string name="search_settings_google_lens_title">Aktivizoni kërkim me Google Lens</string>
+  <!-- Description for the Google Lens Search Settings page feature toggle -->
+  <string name="search_settings_google_lens_description">Dërgon figura dhe foto te Google, për kërkim pamor.</string>
+  <!-- Caption shown under the Google Lens toggle clarifying when the feature is available -->
+  <string name="preferences_google_lens_availability_caption">E përdorshme vetëm kur Google është i aktivizuar më sipër dhe është motori juaj aktiv i kërkimeve teksa shfletoni.</string>
   <!-- Content description for the Google Lens half of the camera mode toggle -->
   <string name="lens_camera_mode_lens">Google Lens</string>
   <!-- Content description for the QR scanner half of the camera mode toggle -->
   <string name="lens_camera_mode_qr">Skanues QR-esh</string>
   <!-- Toast shown when the user picks an image from the gallery in QR mode but no QR code is found in it -->
   <string name="lens_camera_qr_no_code_found">Te figura s’u gjet kod QR</string>
+  <!-- Status shown under an image picked from the gallery or taken with the camera while it is being sent to Google Lens for a visual search -->
+  <string name="lens_camera_loading_status">Po kërkohet për të</string>
   <!-- Button shown under an image picked from the gallery or taken with the camera while it is being sent to Google Lens. Tapping it stops the search and returns to the camera. -->
   <string name="lens_camera_loading_cancel_button">Anuloje</string>
   <!-- Snackbar message shown when an image picked from the gallery or taken with the camera could not be opened or read, so it was never sent to Google Lens. Shown after returning to the camera. -->
   <string name="lens_camera_image_load_failed_v2">S’u ngarkua dot kjo figurë.</string>
+  <!-- Snackbar message shown when an image picked from the gallery or taken with the camera could not be searched because of a network problem or an error from Google Lens. Shown after returning to the camera, next to the lens_camera_upload_failed_retry_button action. -->
+  <string name="lens_camera_upload_failed">S’u morën dot përfundime nga Google Lens</string>
   <!-- Action in the snackbar shown when an image picked from the gallery or taken with the camera could not be searched with Google Lens. Tapping it searches the same image again. -->
   <string name="lens_camera_upload_failed_retry_button">Riprovoni</string>
   <!-- Title of the bottom sheet shown the first time the user opens the Google Lens camera screen -->
   <string name="lens_opt_out_title">Gjejeni me Google Lens</string>
+  <!-- Description of the bottom sheet shown the first time the user opens the Google Lens camera screen -->
+  <string name="lens_opt_out_description">Zgjidhni një figurë, ose përdorni kamerën tuaj, që të merrni përfundime nga Google Lens.</string>
   <!-- Text of the link in the first-run Google Lens bottom sheet that opens the Search settings page -->
   <string name="lens_opt_out_settings_link">Rregullime për Google Lens</string>
   <!-- Button in the first-run Google Lens bottom sheet that dismisses it and starts the camera -->
