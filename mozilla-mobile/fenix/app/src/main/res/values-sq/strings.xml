@@ -188,6 +188,8 @@
   <string name="customize_menu_cannot_hide_section">S’mund të fshihet kjo ndarje</string>
   <!-- Title of the screen where the user chooses which items of a menu section are shown in the menu and in which order. -->
   <string name="edit_menu_items">Përpunoni zëra menuje</string>
+  <!-- Alert message shown in the "Edit menu items" screen when the user tries to hide the last item shown in a menu section, which would leave the section empty. -->
+  <string name="edit_menu_items_section_cannot_be_empty">Ndarja s’mund të jetë e zbrazët</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the Back, Forward, Share and Refresh buttons. Read aloud after "Section", followed by the button names ("Section “Page controls”: Back, Forward, Share, Refresh"). -->
   <string name="browser_menu_section_page_controls">Kontrolle faqeje</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the page tools (Bookmark page, Find in page, Desktop site, Extensions, etc.). Read aloud after "Section", followed by the tool names ("Section “Tools”: Bookmark page, Find in page…"). -->
@@ -343,6 +345,14 @@
   <string name="browser_menu_default_banner_title">Bëjeni %1$s-in parazgjedhjen tuaj</string>
   <!-- Label text within the set as default banner -->
   <string name="browser_menu_default_banner_subtitle_2">I shpejtë, privat dhe krijuar për ju.</string>
+  <!-- Button in the banner prompting the user to set Firefox as their default browser (tapping it sets the app as default browser on the device) -->
+  <string name="browser_menu_default_banner_button">Vëre parazgjedhje</string>
+  <!-- Title text in a banner displayed within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_title">Një menu që ju shkon për shtat</string>
+  <!-- Subtext in a banner within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_subtitle">Ndryshoni renditjen, ose fshihni ç’nuk përdorni.</string>
+  <!-- Label of the button in a banner within the menu to promote the customize menu feature. Tapping it opens the screen where the user can customize the menu. -->
+  <string name="browser_menu_customize_banner_button">Përshtateni menunë</string>
   <!-- Content description (not visible, for screen readers etc.) for recommended extensions in main menu -->
   <string name="browser_menu_recommended_extensions_content_description">Më tepër hollësi</string>
   <!--
@@ -659,6 +669,8 @@
     %1$s is replaced by an active link, using nova_onboarding_marketing_body_link_text_1 as text (“Learn More”).
   -->
   <string name="nova_onboarding_marketing_body_7" tools:ignore="BrandUsage">Mund të na ndihmoni të mbërrijmë në më tepër njerëz duke e lejuar Mozilla-n të njoftojë platformën prej nga erdhët se përdorni Firefox-in. %1$s</string>
+  <!-- Marketing onboarding additional body text. 'Firefox' is intentionally hardcoded. -->
+  <string name="nova_onboarding_marketing_body_line_two" tools:ignore="BrandUsage">Firefox-i është me krenari i pavarur dhe përkushtuar mbrojtjes së web-it të hapët kundër monopolesh teknologjie.</string>
   <!--
     Marketing onboarding additional body text. 'Firefox' is intentionally hardcoded.
     “Allowing” refers to the main button “Allow and Continue”; the ask for the user is to allow communicating back to the platform.
@@ -1179,6 +1191,16 @@
   <string name="preferences_manage_account_summary">Ndryshoni fjalëkalimin tuaj, administroni koleksion të dhënash, ose fshini llogarinë tuaj</string>
   <!-- Preference for triggering sync -->
   <string name="preferences_sync_now">Njëkohësoje tani</string>
+  <!-- Sync preferences - Title of the error message displayed if syncing fails -->
+  <string name="account_sync_error_title">S’u njëkohësuan dot të dhënat tuaja</string>
+  <!-- Sync preferences - Title of the error message displayed if syncing fails because the user needs to re-authenticate -->
+  <string name="account_error_title">Gabim llogarie. Që të rifillojë njëkohësimi, ju lutemi, ribëni hyrjen.</string>
+  <!-- Sync preferences - Body of the sync error message. %1$s is the date of the last successful sync. -->
+  <string name="account_error_last_sync">Njëkohësimi i fundit më: %1$s</string>
+  <!-- Sync preferences - Body of the sync error message. Displayed after "Last sync:" (account_error_last_sync) instead of a date, when the account has never successfully synced in the past. -->
+  <string name="account_error_never_synced">kurrë</string>
+  <!-- Sync preferences - Link button in the sync error message. Clicking it retries syncing. -->
+  <string name="account_sync_error_retry">Riprovo</string>
   <!-- Preference category for sync -->
   <string name="preferences_sync_category">Zgjidhni çfarë të njëkohësohet</string>
   <!-- Preference category for sync controls -->
@@ -1738,6 +1760,10 @@
   <string name="close_tab_and_delete_group_confirmation_dialog_confirm">Fshije grupin</string>
   <!-- Text shown on the cancel button in the Close last tab and delete tab group confirmation dialog. -->
   <string name="close_tab_and_delete_group_confirmation_dialog_cancel">Anuloje</string>
+  <!-- Text shown on the confirm button for the confirmation dialog shown when moving the last tab out of a group will delete the group. -->
+  <string name="move_last_tab_and_delete_group_confirmation_dialog_confirm">Lëvize skedën</string>
+  <!-- Text shown on the cancel button for the confirmation dialog shown when moving the last tab out of a group will delete the group. -->
+  <string name="move_last_tab_and_delete_group_confirmation_dialog_cancel">Anuloje</string>
   <!-- Content description for the three dot button next to a tab group" -->
   <string name="tab_group_three_dot_button_content_description">Më tepër mundësi</string>
   <!-- Text shown on the edit button for a tab group on the three dot menu -->
@@ -2027,10 +2053,16 @@
   <string name="webcompat_reporter_clear_reason_content_description">Spastroje arsyen e përzgjedhur</string>
   <!-- The error message of the description when the user selects "Something else" as the reason, but left the description empty or too short. -->
   <string name="webcompat_reporter_description_error">Ju lutemi, jepni të paktën 10 shenja</string>
+  <!-- The label/title of a optional field in the Web Compat Reporter feature for adding additional information. -->
+  <string name="webcompat_reporter_label_optional_description">Që të na ndihmoni ta hetojmë, përshkruajeni problemin në hollësi (në daçi)</string>
   <!-- The button text for the send button to submit the provided form data. -->
   <string name="webcompat_reporter_send_report">Dërgoje njoftimin</string>
   <!-- Text for a snackbar to confirm the successful submission of a WebCompat report. -->
   <string name="webcompat_reporter_success_snackbar_text_2">Njoftimi u dërgua</string>
+  <!-- Placeholder text for the description field to prompt the user on what they should type. -->
+  <string name="webcompat_reporter_problem_description_placeholder_text_2">Ç’ndodhi? Ç’prisnit të ndodhte? Ju lutemi, jepni hapat si të riprodhohet problemi.</string>
+  <!-- Label of the checkbox on the “Report broken site” screen for sending URLS blocked by Enhanced Tracking Protection. -->
+  <string name="webcompat_reporter_etp_checkbox_text_2">Dërgo listë objektesh të bllokuar nga mbrojtja nga gjurmimet</string>
   <!-- The button text for the preview report button to view a preview of the report. -->
   <string name="webcompat_reporter_preview_report">Bëni Paraparje të Raportimit</string>
   <!-- The title shown at the top of the WebCompat Report preview panel. This appears after the user taps the “Preview” button before sending a report. -->
@@ -2399,6 +2431,8 @@
   <string name="menu_print">Shtypni</string>
   <!-- Sub-header in the dialog to share a link to another sync device -->
   <string name="share_device_subheader">Dërgojeni në pajisje</string>
+  <!-- Content description for the drag handle that dismisses the Send to Device bottom sheet -->
+  <string name="send_to_devices_bottom_sheet_close_content_description">Mbylle “Dërgoje në Pajisje”</string>
   <!-- Text for the QR code action in the native share sheet -->
   <string name="share_qr_code">Kod QR</string>
   <!-- Title shown in the QR code display screen -->
@@ -3077,6 +3111,8 @@
   <string name="ip_protection_data_limit_label">Kufi mujor të dhënash</string>
   <!-- Accessibility description for the button that closes promotional banners or messages on the VPN settings screen (without triggering any effect) -->
   <string name="ip_protection_settings_message_dismiss">Hidhe tej</string>
+  <!-- Action label for the VPN sign-in upsell message. -->
+  <string name="ip_protection_settings_message_gpi_upsell_action">Hyni</string>
   <!-- Header for the browser VPN `location` section -->
   <string name="ip_protection_location_section">Vendndodhje</string>
   <!-- Label for the recommended automatic location option on the browser VPN settings screen -->
@@ -3121,12 +3157,18 @@
   <string name="ip_protection_location_title" tools:ignore="UnusedResources">Vendndodhje</string>
   <!-- Label for the Recommended server location option which is automatically selected by the browser. -->
   <string name="ip_protection_recommended_location" tools:ignore="UnusedResources">E rekomanduar</string>
+  <!-- Body for the card that promotes the standalone Mozilla VPN product. -->
+  <string name="ip_protection_mozilla_vpn_upsell_body" tools:ignore="UnusedResources">Zgjidhni mes mbi 300 vendndodhjes dhe mbrojini krejt aplikacionet tuaja në deri 5 pajisje.</string>
   <!-- Label for the button that takes the user to get the standalone Mozilla VPN product. -->
   <string name="ip_protection_mozilla_vpn_upsell_button" tools:ignore="UnusedResources,BrandUsage">Merrni Mozilla VPN</string>
   <!-- Title for the browser VPN location picker screen. -->
   <string name="ip_protection_location_picker_title" tools:ignore="UnusedResources">Zgjidhni vendndodhje VPN-je</string>
   <!-- Description for what it means to use the Recommended setting and let the app automatically pick the best server location. -->
   <string name="ip_protection_location_fastest_description" tools:ignore="BrandUsage">Firefox-i gjen vendndodhjen më të shpejtë</string>
+  <!-- Description for an unavailable VPN location in the location list. -->
+  <string name="ip_protection_location_unavailable_description">Jo i gatshëm</string>
+  <!-- Error message shown when the selected browser VPN location is unavailable. -->
+  <string name="ip_protection_location_unavailable" tools:ignore="UnusedResources">Vendndodhje jo e passhme. Zgjidhni një vendndodhje tjetër.</string>
   <!-- Title for the browser VPN location selection screen (displayed in the app bar) -->
   <string name="ip_protection_locations_title">Zgjidhni vendndodhje VPN-je</string>
   <!-- Content description for the browser VPN location selection screen top bar back button -->
@@ -3267,6 +3309,8 @@
   <string name="addresses_townland" tools:ignore="UnusedResources">Komunë</string>
   <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is used as secondary address information (below the country level, e.g. county) in Honk Kong, Sudan, Syria, Türkiye, and as sublocality (civil entity below a locality, e.g. district) in Korea. -->
   <string name="addresses_district" tools:ignore="UnusedResources">Distrikt</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Used in the United Kingdom, Norway and Sweden -->
+  <string name="addresses_post_town" tools:ignore="UnusedResources">Lokalitet postar</string>
   <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is used as a tertiary address information (below the state level, e.g. Tasmania in Australia -->
   <string name="addresses_suburb" tools:ignore="UnusedResources">Rrethinë</string>
   <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is crucial for addressing in regions where county lines play a key role in postal services. -->
@@ -3446,6 +3490,8 @@
   <string name="homepage_shortcuts_popular_sites">Sajte popullore</string>
   <!-- Label for the preference to show the shortcuts for the most visited top sites on the homepage -->
   <string name="top_sites_toggle_top_recent_sites_4">Shkurtore</string>
+  <!-- Label for the preference to show frequently visited sites as shortcuts on the browser homepage -->
+  <string name="top_sites_toggle_frequently_visited_sites">Sajte të vizituar rëndom</string>
   <!-- Title text displayed in the rename top site dialog. -->
   <string name="top_sites_rename_dialog_title">Emër</string>
   <!-- Hint for renaming title of a shortcut -->
@@ -3620,6 +3666,12 @@
     %1$s is the size in kilobytes or megabytes of the language file.
   -->
   <string name="translations_download_language_file_dialog_title">Të shkarkohet nën mënyrën ruajtje të dhënash (%1$s)?</string>
+  <!--
+    Translations options dialog
+
+    Title of the translation options dialog that allows a user to set their translation preferences for the site the user is currently on.
+  -->
+  <string name="translation_option_bottom_sheet_title_heading2">Parapëlqime përkthimi</string>
   <!--
     Translations options dialog
 
@@ -3852,6 +3904,8 @@
   <string name="certificate_details_panel_secure_connection_title">Lidhje e siguruar</string>
   <!-- Certificate panel - Label for the organization, locality and country the website's certificate was issued to -->
   <string name="certificate_details_panel_issued_to_label">Dëshmi lëshuar për:</string>
+  <!-- Certificate panel - Label for the name of the certificate authority that verified and issued the website's certificate -->
+  <string name="certificate_details_panel_verified_by_label">Verifikuar nga:</string>
   <!--
     Description text for a dialog confirming whether the user wants to delete all data for current site.
     %s is a placeholder for the base domain of website.
@@ -4359,12 +4413,18 @@
   <string name="terms_of_use_prompt_body_line_two_alternative" tools:ignore="UnusedResources">Mund të mësoni më tepër %1$s.</string>
   <!-- Link text for terms_of_use_prompt_body_line_two_alternative that links to a site with more information about the Terms of Use -->
   <string name="terms_of_use_prompt_body_line_two_alternative_link" tools:ignore="UnusedResources">këtu</string>
+  <!-- Label shown on the sports widget match status badge when the start of a match has been delayed. -->
+  <string name="wrex_widget_match_delayed">Me vonesë</string>
   <!-- Label shown on the sports widget match status badge when a match has been suspended after it started. -->
   <string name="wrex_widget_match_suspended">E pezulluar</string>
   <!-- Label shown on the sports widget match status badge when a match has been postponed to a later date. -->
   <string name="wrex_widget_match_postponed">E shtyrë</string>
+  <!-- Label shown on the sports widget match status badge when a match has been canceled. -->
+  <string name="wrex_widget_match_canceled">E anuluar</string>
   <!-- Sports widget action label to refresh match data after an error. -->
   <string name="wrex_widget_error_refresh">Rifreskoje</string>
+  <!-- Sports widget menu item that opens the team's matches and results page. -->
+  <string name="wrex_widget_matches_and_results">Ndeshje dhe Përfundime</string>
   <!-- Sports widget menu item to view the team's match results. -->
   <string name="wrex_widget_results">Përfundime</string>
   <!-- Sports widget menu item to view the league standings table. -->
@@ -4373,6 +4433,10 @@
   <string name="wrex_widget_wallpapers">Sfonde</string>
   <!-- Sports widget menu item to remove the widget from the homepage. -->
   <string name="wrex_widget_remove_widget">Hiqe Widget-in</string>
+  <!-- Title used when sharing the team's matches page from the sports widget. %1$s is the app name (for example, "Firefox") and %2$s is the team name (for example, "Wrexham AFC"). -->
+  <string name="wrex_widget_share_title">%1$s - %2$s</string>
+  <!-- Sports widget match status label shown during half-time of a match. -->
+  <string name="wrex_widget_match_half_time">Pjesë</string>
   <!-- Sports widget match status label shown during penalties of a match. -->
   <string name="wrex_widget_match_penalties">Njëmbëdhjetëmetërsha</string>
   <!-- Content description (for accessibility, not displayed) for the overflow (more options) menu button on the sports widget card. -->
@@ -4410,6 +4474,11 @@
   <string name="context_menu_open_image_with_google_lens">Kërkoni me Google Lens</string>
   <!-- Toast shown when the user denies the camera permission requested by the Lens camera screen -->
   <string name="lens_camera_permission_denied">Leje e mohuar</string>
+  <!--
+    Title shown at the top of the camera screen, next to the close button, telling the
+    user that the photo they capture will be sent to Google Lens for a visual search.
+  -->
+  <string name="lens_camera_title_lens">Google Lens</string>
   <!--
     Title shown at the top of the camera screen, next to the close button, telling the
     user that the camera is being used to scan a QR code.
