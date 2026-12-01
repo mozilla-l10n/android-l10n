@@ -1957,7 +1957,7 @@
   -->
   <string name="download_rename_error_exists_error">\"%s\" 파일이 이미 이 위치에 존재합니다</string>
   <!-- Error message when renaming with an invalid file name. -->
-  <string name="download_rename_error_invalid_name_error">파일 이름에 \"/\"를 사용할 수 없음</string>
+  <string name="download_rename_error_invalid_name_error">파일 이름에 “/”를 사용할 수 없음</string>
   <!-- Error message shown when a user tries to rename a downloaded file but only changes the casing (e.g., "file.txt" to "File.txt"). -->
   <string name="download_rename_error_case_only_error">대문자나 소문자만 변경되었습니다. 다른 파일 이름을 사용해 보세요.</string>
   <!-- Title for the alert dialog when the file cannot be renamed. -->
@@ -2157,7 +2157,7 @@
   <!-- Unsubmitted crash dialog positive button to submit crash report, displayed in all capital letters. -->
   <string name="unsubmitted_crash_dialog_positive_button_3" tools:ignore="UnusedResources">충돌 보고서 보내기</string>
   <!-- Body text for crash report dialog. %s is the link text in the annotated string (ie. "Learn More") -->
-  <string name="unsubmitted_crash_dialog_body">충돌 보고서는 저희가 브라우저 문제를 진단하고 해결하는데 도움을 줍니다. 보고서에는 개인 정보나 민감한 정보가 포함되어 있을 수 있습니다. %s</string>
+  <string name="unsubmitted_crash_dialog_body">충돌 보고서는 저희가 브라우저 문제를 진단하고 해결하는 데 도움을 줍니다. 보고서에는 개인 정보나 민감한 정보가 포함되어 있을 수 있습니다. %s</string>
   <string name="unsubmitted_crash_dialog_learn_more">더 알아보기</string>
   <!-- Unsubmitted crash dialog button to open a web page with more details on the feature and privacy policy -->
   <string name="unsubmitted_crash_requested_by_devs_learn_more">더 알아보기</string>
@@ -2657,7 +2657,7 @@
   <!-- Title for the Delete browsing data on quit preference -->
   <string name="preferences_delete_browsing_data_on_quit">종료시 탐색 데이터 삭제</string>
   <!-- Summary for the Delete browsing data on quit preference. "Quit" translation should match delete_browsing_data_on_quit_action translation. -->
-  <string name="preference_summary_delete_browsing_data_on_quit_2">주 메뉴에서 \"종료\"를 선택하면 탐색 데이터를 자동으로 삭제합니다</string>
+  <string name="preference_summary_delete_browsing_data_on_quit_2">주 메뉴에서 “종료”를 선택하면 탐색 데이터를 자동으로 삭제합니다</string>
   <!-- Title text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_title">삭제할 시간 범위</string>
   <!-- Body text of a delete browsing data dialog. -->
@@ -2841,7 +2841,7 @@
   <!-- Description of cryptominers that can be blocked by Enhanced Tracking Protection -->
   <string name="etp_cryptominers_description">악의적인 스크립트가 디지털 통화를 채굴하기 위해 기기에 액세스하는 것을 방지합니다.</string>
   <!-- Description of fingerprinters that can be blocked by Enhanced Tracking Protection -->
-  <string name="etp_known_fingerprinters_description">추적 목적으로 사용할 수 있는 사용자 기기에 대해 고유하게 식별 가능한 데이터가 수집되지 않도록합니다.</string>
+  <string name="etp_known_fingerprinters_description">추적 목적으로 사용할 수 있는 사용자 기기에 대해 고유하게 식별 가능한 데이터가 수집되지 않도록 합니다.</string>
   <!-- Category of trackers (tracking content) that can be blocked by Enhanced Tracking Protection -->
   <string name="etp_tracking_content_title">추적 콘텐츠</string>
   <!-- Description of tracking content that can be blocked by Enhanced Tracking Protection -->
@@ -2880,7 +2880,7 @@
 
     Preference title for DNS over HTTPS settings
   -->
-  <string name="preference_doh_title">DNS Over HTTPS</string>
+  <string name="preference_doh_title">DNS over HTTPS</string>
   <!-- Description of the preference to enable "DNS over HTTPS". %1$s is replaced by a link using `preference_doh_learn_more` at text ("Learn More"). -->
   <string name="preference_doh_summary">DNS over HTTPS는 암호화된 연결을 통해 도메인 이름에 대한 요청을 전송하여 보안 DNS를 제공하고 다른 사람들이 사용자가 액세스하려는 웹 사이트를 보기 어렵게 만듭니다. %1$s</string>
   <!-- Used as text for the link in `preference_doh_title`, points to documentation about "DNS over HTTPS" -->
@@ -3155,10 +3155,28 @@
   <string name="ip_protection_learn_more">더 알아보기</string>
   <!-- Label for the monthly data allowance section on the browser VPN settings screen -->
   <string name="ip_protection_data_limit_label">월간 데이터 제한</string>
+  <!--
+    Title for the VPN data reset upsell card that is shown when a user is using VPN without a Firefox account and their data gets refreshed.
+    %1$s is the data limit in gigabytes that they are allowed to use without an account (e.g 50)
+  -->
+  <string name="ip_protection_settings_message_gpi_reset_upsell_title">VPN 데이터 %1$sGB 초기화 완료, 지금 바로 사용 가능</string>
+  <!-- Message for the VPN data reset upsell card that is shown when a user is using VPN without a Firefox account, and their data gets refreshed. -->
+  <string name="ip_protection_settings_message_gpi_reset_upsell_message">VPN을 켜서 개인 정보 보호를 더욱 강화하세요. 매달 무료로 제공해드립니다.</string>
   <!-- Accessibility description for the button that closes promotional banners or messages on the VPN settings screen (without triggering any effect) -->
   <string name="ip_protection_settings_message_dismiss">닫기</string>
+  <!--
+    Title for the VPN sign-in upsell message.
+    %1$s is the VPN data limit in gigabytes after signing in (for example, 50).
+  -->
+  <string name="ip_protection_settings_message_gpi_upsell_title">VPN 데이터 한도를 %1$s GB로 늘리세요</string>
   <!-- Action label for the VPN sign-in upsell message. -->
   <string name="ip_protection_settings_message_gpi_upsell_action">로그인</string>
+  <!--
+    Data usage shown on the browser VPN settings screen.
+    %1$.1f is the data remaining in GB (for example "8.3"). The remaining amount and its unit are shown in bold; keep the <b> and </b> tags around them
+    %2$.1f is the total monthly allowance in GB (for example "50.0").
+  -->
+  <string name="ip_protection_data_limit_value_styled"><![CDATA[<b>%1$.1f GB</b> / %2$.1f GB 남음]]></string>
   <!--
     Data usage shown on the browser VPN settings screen.
     %1$.1f is the data remaining in GB (for example "8.3").
@@ -3541,7 +3559,7 @@
   <!-- This is the hint text that is shown inline on the hostname field of the create new login page. 'https://www.example.com' intentionally hardcoded here -->
   <string name="add_login_hostname_hint_text">https://www.example.com</string>
   <!-- This is an error message shown below the hostname field of the add login page when a hostname does not contain http or https. -->
-  <string name="add_login_hostname_invalid_text_3">웹 주소에는 \"https://\" 또는 \"http://\"가 포함되어야 합니다.</string>
+  <string name="add_login_hostname_invalid_text_3">웹 주소에는 “https://” 또는 “http://”가 포함되어야 합니다.</string>
   <!-- This is an error message shown below the hostname field of the add login page when a hostname is invalid. -->
   <string name="add_login_hostname_invalid_text_2">유효한 호스트 이름은 필수입니다</string>
   <!--
@@ -3993,7 +4011,7 @@
       Description text for the protection panel banner when privacy dashboard is enabled.
       %1$d is the number of trackers blocked.
     -->
-    <item quantity="other">이 사이트에서 추적기 \u0020%1$d개가 차단되었습니다.</item>
+    <item quantity="other">이 사이트에서 추적기 %1$d개가 차단되었습니다.</item>
   </plurals>
   <!--
     Description text for the protection panel banner when privacy dashboard is enabled.
