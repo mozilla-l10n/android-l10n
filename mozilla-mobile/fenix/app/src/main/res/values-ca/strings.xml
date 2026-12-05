@@ -188,6 +188,10 @@
   <string name="customize_menu_cannot_hide_section">Aquesta secció no es pot amagar</string>
   <!-- Title of the screen where the user chooses which items of a menu section are shown in the menu and in which order. -->
   <string name="edit_menu_items">Editeu els elements del menú</string>
+  <!-- Alert message shown in the "Edit menu items" screen when the user tries to move the Extensions item inside the "More" section, which is not supported. For "Extensions" use the term in browser_menu_extensions and for "More" use the term in browser_menu_more_settings, for consistency. -->
+  <string name="edit_menu_items_extensions_cannot_be_moved_into_more">Les extensions no es poden moure a «Més»</string>
+  <!-- Alert message shown in the "Edit menu items" screen when the user tries to hide the last item shown in a menu section, which would leave the section empty. -->
+  <string name="edit_menu_items_section_cannot_be_empty">La secció no pot estar buida</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the Back, Forward, Share and Refresh buttons. Read aloud after "Section", followed by the button names ("Section “Page controls”: Back, Forward, Share, Refresh"). -->
   <string name="browser_menu_section_page_controls">Controls de la pàgina</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the page tools (Bookmark page, Find in page, Desktop site, Extensions, etc.). Read aloud after "Section", followed by the tool names ("Section “Tools”: Bookmark page, Find in page…"). -->
@@ -335,6 +339,14 @@
   <string name="browser_menu_default_banner_title">Feu que el %1$s sigui el navegador per defecte</string>
   <!-- Label text within the set as default banner -->
   <string name="browser_menu_default_banner_subtitle_2">Ràpid, privat i fet a mida.</string>
+  <!-- Button in the banner prompting the user to set Firefox as their default browser (tapping it sets the app as default browser on the device) -->
+  <string name="browser_menu_default_banner_button">Fes que sigui el navegador per defecte</string>
+  <!-- Title text in a banner displayed within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_title">Un menú que s’adapta al vostre gust</string>
+  <!-- Subtext in a banner within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_subtitle">Canvieu l’ordre dels elements o amagueu aquells que no utilitzeu.</string>
+  <!-- Label of the button in a banner within the menu to promote the customize menu feature. Tapping it opens the screen where the user can customize the menu. -->
+  <string name="browser_menu_customize_banner_button">Personalitza el menú</string>
   <!--
     Extensions management fragment
 
@@ -1165,6 +1177,12 @@
   <string name="preferences_manage_account_summary">Canvieu la contrasenya, gestioneu la recollida de dades o suprimiu el vostre compte</string>
   <!-- Preference for triggering sync -->
   <string name="preferences_sync_now">Sincronitza ara</string>
+  <!-- Sync preferences - Title of the error message displayed if syncing fails because the user needs to re-authenticate -->
+  <string name="account_error_title">Error del compte. Torneu a iniciar la sessió per a reprendre la sincronització.</string>
+  <!-- Sync preferences - Body of the sync error message. Displayed after "Last sync:" (account_error_last_sync) instead of a date, when the account has never successfully synced in the past. -->
+  <string name="account_error_never_synced">mai</string>
+  <!-- Sync preferences - Link button in the sync error message. Clicking it retries syncing. -->
+  <string name="account_sync_error_retry">Reintenta</string>
   <!-- Preference category for sync -->
   <string name="preferences_sync_category">Trieu què voleu sincronitzar</string>
   <!-- Preference category for sync controls -->
@@ -1470,7 +1488,7 @@
   <!-- Title of preference that allows a user to auto close tabs after a specified amount of time -->
   <string name="preferences_close_tabs">Tanca les pestanyes</string>
   <!-- Option for auto closing tabs that will never auto close tabs, always allows user to manually close tabs -->
-  <string name="close_tabs_manually">Manualment</string>
+  <string name="close_tabs_manually">Mai</string>
   <!-- Option for auto closing tabs that will auto close tabs after one day -->
   <string name="close_tabs_after_one_day">Al cap d’un dia</string>
   <!-- Option for auto closing tabs that will auto close tabs after one week -->
@@ -3120,8 +3138,12 @@
   <string name="ip_protection_learn_more">Més informació</string>
   <!-- Label for the monthly data allowance section on the browser VPN settings screen -->
   <string name="ip_protection_data_limit_label">Límit de dades mensual</string>
+  <!-- Message for the VPN data reset upsell card that is shown when a user is using VPN without a Firefox account, and their data gets refreshed. -->
+  <string name="ip_protection_settings_message_gpi_reset_upsell_message">Activeu la VPN per a obtenir més privadesa, de franc cada mes.</string>
   <!-- Accessibility description for the button that closes promotional banners or messages on the VPN settings screen (without triggering any effect) -->
   <string name="ip_protection_settings_message_dismiss">Descarta</string>
+  <!-- Action label for the VPN sign-in upsell message. -->
+  <string name="ip_protection_settings_message_gpi_upsell_action">Inicia la sessió</string>
   <!--
     Data usage shown on the browser VPN settings screen.
     %1$.1f is the data remaining in GB (for example "8.3").
@@ -3250,6 +3272,8 @@
   <string name="preferences_credit_cards_save_and_autofill_cards_summary_2">El %s xifra totes les formes de pagament que deseu</string>
   <!-- Preference for saving the security codes of credit cards. -->
   <string name="preferences_credit_cards_save_security_codes">Desa els codis de seguretat</string>
+  <!-- Preference summary for saving the security codes of credit cards. %s is the name of the app (for example "Firefox"). -->
+  <string name="preferences_credit_cards_save_security_codes_summary">El %s xifra el número de la targeta i el codi de seguretat per a pagar més ràpid en el futur</string>
   <!-- Preference option for syncing credit cards across devices. This is displayed when the user is not signed into sync -->
   <string name="preferences_credit_cards_sync_cards_across_devices">Sincronitza les targetes entre dispositius</string>
   <!-- Preference option for syncing credit cards across devices. This is displayed when the user is signed into sync -->
