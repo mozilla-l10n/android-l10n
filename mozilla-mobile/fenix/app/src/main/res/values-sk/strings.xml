@@ -20,7 +20,7 @@
   <!-- Content description (not visible, for screen readers etc.): "Private Browsing" menu button. -->
   <string name="content_description_private_browsing">Súkromné prehliadanie</string>
   <!-- Placeholder text shown in the search bar before a user enters text for the default engine -->
-  <string name="search_hint">Hľadať</string>
+  <string name="search_hint">Zadajte adresu alebo výraz vyhľadávania</string>
   <!-- Shorter placeholder text shown in the search bar when an additional action (voice search) is rendered alongside the hint. -->
   <string name="search_hint_short">Hľadať</string>
   <!-- Placeholder text shown in the search bar before a user enters text for a general engine -->
@@ -101,7 +101,7 @@
 
     Text for the info message. %1$s is the name of the app (for example "Firefox").
   -->
-  <string name="open_in_app_cfr_info_message_2">%1$s môžete nastaviť tak, aby automaticky otváral odkazy v tejto aplikácii.</string>
+  <string name="open_in_app_cfr_info_message_2">%1$s môžete nastaviť tak, aby automaticky otváral odkazy v aplikáciách.</string>
   <!-- Text for the positive action button -->
   <string name="open_in_app_cfr_positive_button_text">Prejsť do nastavení</string>
   <!-- Text for the negative action button -->
@@ -1608,10 +1608,9 @@
       Title for the list of tab groups used by a11y services
       The %1$d will be replaced by the number of opened tab groups
     -->
-    <item quantity="one">%1$d otvorená karta. Ťuknutím prepnete karty.</item>
-    <item quantity="few">%1$d otvorené karty. Ťuknutím prepnete karty.</item>
-    <item quantity="many">%1$d otvorených kariet. Ťuknutím prepnete karty.</item>
-    <item quantity="other">%1$d otvorených kariet. Ťuknutím prepnete karty.</item>
+    <item quantity="one">Je otvorená %1$d skupina kariet. Ťuknutím prepnete karty.</item>
+    <item quantity="few">Sú otvorené %1$d skupiny kariet. Ťuknutím prepnete karty.</item>
+    <item quantity="other">Je otvorených %1$d skupín kariet. Ťuknutím prepnete karty.</item>
   </plurals>
   <!--
     Title for the list of tabs in the synced tabs used by a11y services
@@ -1699,7 +1698,7 @@
   <!-- Content description (accessibility label) for button to dismiss the tab group onboarding item. -->
   <string name="tab_group_onboarding_item_dismiss_content_description">Zavrieť propagačné informácie o skupinách kariet</string>
   <!-- The header text displayed on the tab groups page when no tab groups are open -->
-  <string name="tab_manager_empty_tab_groups_page_header">Vyskúšajte skupiny kariet, budete menej rolovať a viac sa zabávať</string>
+  <string name="tab_manager_empty_tab_groups_page_header">Vyskúšajte skupiny kariet, budete menej rolovať a viac toho stihnete</string>
   <!-- The description displayed on the tab groups page when no tab groups are open -->
   <string name="tab_manager_empty_tab_groups_page_description">Vyberte karty na vytvorenie skupiny. Sú uložené tu a pripravené, keď ich budete potrebovať.</string>
   <!--
@@ -2013,7 +2012,7 @@
     %1$s is the current file size that has been downloaded.
     %2$s is the total size of the downloaded file.
   -->
-  <string name="download_item_in_progress_description_pending">%1$s / %2$s</string>
+  <string name="download_item_in_progress_description_pending">%1$s / %2$s • čaká sa</string>
   <!--
     Description of an in progress download item, displayed in the downloads list when the total download size is unknown. This results in the estimated download time remaining to be unknown also.
     %1$s is the current file size that has been downloaded.
@@ -2557,7 +2556,7 @@
     Title shown in the notification that pops up to remind the user to set fenix as default browser.
     The app name is in the text, due to limitations with localizing Nimbus experiments
   -->
-  <string name="nimbus_notification_default_browser_title" tools:ignore="BrandUsage,UnusedResources">Firefox je rýchly a bezpečný</string>
+  <string name="nimbus_notification_default_browser_title" tools:ignore="BrandUsage,UnusedResources">Firefox je rýchly a poskytuje súkromie</string>
   <!--
     Text shown in the notification that pops up to remind the user to set fenix as default browser.
     The app name is in the text, due to limitations with localizing Nimbus experiments
@@ -2632,7 +2631,7 @@
   <!-- Title for Accessibility Text Automatic Size Scaling Preference -->
   <string name="preference_accessibility_auto_size_2">Automatická veľkosť písma</string>
   <!-- Summary for Accessibility Text Automatic Size Scaling Preference -->
-  <string name="preference_accessibility_auto_size_summary">Veľkosť písma sa riadi vašimi nastaveniami systému. Ak chcete spravovať veľkosť písma, upravte svoje nastavenia.</string>
+  <string name="preference_accessibility_auto_size_summary">Veľkosť písma sa bude zhodovať s nastaveniami systému Android. Vypnite túto možnosť, ak chcete veľkosť písma spravovať tu.</string>
   <!-- Title for the Delete browsing data preference -->
   <string name="preferences_delete_browsing_data">Odstrániť údaje o prehliadaní</string>
   <!-- Title for the tabs item in Delete browsing data -->
@@ -2687,7 +2686,7 @@
   <!-- Text for the snackbar confirmation that the data was deleted -->
   <string name="preferences_delete_browsing_data_snackbar">Údaje o prehliadaní boli odstránené</string>
   <!-- Text for the snackbar to show the user that the deletion of browsing data is in progress -->
-  <string name="deleting_browsing_data_in_progress">Odstraňujem súkromné údaje…</string>
+  <string name="deleting_browsing_data_in_progress">Odstraňujú sa údaje prehliadania…</string>
   <!-- Dialog message to the user asking to delete all history items inside the opened group. %s is a history group name. -->
   <string name="delete_all_history_group_prompt_message">Odstrániť všetky stránky v skupine “%s”</string>
   <!-- Text for the cancel button for the history group deletion dialog -->
@@ -2770,7 +2769,7 @@
   <!-- Preference for enhanced tracking protection for the standard protection settings -->
   <string name="preference_enhanced_tracking_protection_standard_default_1">Štandardná (predvolená)</string>
   <!-- Preference description for enhanced tracking protection for the standard protection settings -->
-  <string name="preference_enhanced_tracking_protection_standard_description_5">Stránky sa budú načítavať normálne, no budú obsahovať menej sledovacích prvkov.</string>
+  <string name="preference_enhanced_tracking_protection_standard_description_5">Stránky sa budú načítavať normálne, no bude blokovaných menej sledovacích prvkov.</string>
   <!-- Accessibility text for the Standard protection information icon -->
   <string name="preference_enhanced_tracking_protection_standard_info_button">Čo blokuje štandardná ochrana pred sledovaním</string>
   <!-- Preference for enhanced tracking protection for the strict protection settings -->
@@ -2814,7 +2813,7 @@
   -->
   <string name="preference_enhanced_tracking_protection_custom_cookies">Cookies</string>
   <!-- Option for enhanced tracking protection for the custom protection settings for cookies -->
-  <string name="preference_enhanced_tracking_protection_custom_cookies_1">Sledovacie prvky sociálnych sietí</string>
+  <string name="preference_enhanced_tracking_protection_custom_cookies_1">Sledovacie prvky sociálnych sietí a sledovanie medzi stránkami</string>
   <!-- Option for enhanced tracking protection for the custom protection settings for cookies -->
   <string name="preference_enhanced_tracking_protection_custom_cookies_2">Cookies z nenavštívených stránok</string>
   <!-- Option for enhanced tracking protection for the custom protection settings for cookies -->
@@ -3119,7 +3118,7 @@
   <!-- Title for Accessibility Force Enable Zoom Preference -->
   <string name="preference_accessibility_force_enable_zoom">Približovanie na všetkých stránkach</string>
   <!-- Summary for Accessibility Force Enable Zoom Preference -->
-  <string name="preference_accessibility_force_enable_zoom_summary">Povolenie priblíženia aj na stránkach, ktoré toto gesto nepodporujú.</string>
+  <string name="preference_accessibility_force_enable_zoom_summary">Povolenie priblíženia a zmenšenia prstami aj na stránkach, ktoré toto gesto blokujú.</string>
   <!-- Saved logins sorting strategy menu item -by name- (if selected, it will sort saved logins alphabetically) -->
   <string name="saved_logins_sort_strategy_alphabetically">názvu (A-Z)</string>
   <!-- Saved logins sorting strategy menu item -by last used- (if selected, it will sort saved logins by last used) -->
@@ -4585,7 +4584,7 @@
 
     Title of Settings Search. "Search" is a verb here
   -->
-  <string name="settings_search_title">Nastavenia vyhľadávania</string>
+  <string name="settings_search_title">Hľadať v nastaveniach</string>
   <!-- Content description (not visible, for screen readers etc.) for the button to clear the search field for settings search -->
   <string name="content_description_settings_search_clear_search">Vymazať hľadanie</string>
   <!-- Content description (not visible, for screen readers etc.) for the button to navigate back to the Settings page from the Settings Search screen. -->
