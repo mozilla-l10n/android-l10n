@@ -1141,6 +1141,11 @@
   <!-- Title for the dialog that is shown when there is not enough storage space to download a file. -->
   <string name="download_file_has_not_enough_storage_dialog_title">داخس جاگہ اف</string>
   <!--
+    Message for the dialog that is shown when there is not enough storage space to download a file.
+    %s is the name of the file to download.
+  -->
+  <string name="download_file_has_not_enough_storage_dialog_message"><![CDATA[دا ڈیوائس ٹی <b>%s</b> اے ڈاونلوڈ کننگ کن کافی جاگہ اف.]]></string>
+  <!--
     Text for the confirm button in the dialog that is shown when there is not enough storage space to download a file.
     This button will navigate the user to the device's storage management settings.
   -->
@@ -1467,6 +1472,19 @@
   <string name="create_collection_view">ہربو</string>
   <!-- Text for the cancel button from collection dialogs -->
   <string name="create_collection_negative">کینسل</string>
+  <!--
+    Share
+
+    Share screen header
+  -->
+  <string name="share_header_2">بشخبو</string>
+  <!--
+    Content description (not visible, for screen readers etc.):
+    "Share" button. Opens the share menu when pressed.
+  -->
+  <string name="share_button_content_description">بشخبو</string>
+  <!-- Text for the Save to PDF feature in the share menu -->
+  <string name="share_save_to_pdf">بطور PDF خوندی کبو</string>
   <!-- Text for error message when generating a PDF file Text. -->
   <string name="unable_to_save_to_pdf_error">PDF جوڑ کننگ متو</string>
   <!-- Text for standard error snackbar dismiss button. -->
@@ -1477,6 +1495,8 @@
   <string name="menu_print">چاپ</string>
   <!-- Sub-header in the dialog to share a link to another sync device -->
   <string name="share_device_subheader">ڈیوائس اے رائ کبو</string>
+  <!-- Content description for the drag handle that dismisses the Send to Device bottom sheet -->
+  <string name="send_to_devices_bottom_sheet_close_content_description">ڈیوائس اے رائ کننگ اے بند کبو</string>
   <!-- Text for the QR code action in the native share sheet -->
   <string name="share_qr_code">QR کوڈ</string>
   <!-- Title shown in the QR code display screen -->
@@ -1493,6 +1513,8 @@
   <string name="qr_code_download_success">QR کوڈ ڈاونلوڈاتے ٹی خوندی مس</string>
   <!-- Toast shown when saving the QR code to Downloads fails -->
   <string name="qr_code_download_failure">QR کوڈ خوندی مننگ ناکام مس</string>
+  <!-- Sub-header in the dialog to share a link to an app from the full list -->
+  <string name="share_link_all_apps_subheader">کل کاریماک</string>
   <!-- Sub-header in the dialog to share a link to an app from the most-recent sorted list -->
   <string name="share_link_recent_apps_subheader">زوتیاٹ دو بروک</string>
   <!-- Text for the copy link action in the share screen. -->
@@ -1772,6 +1794,8 @@
   <string name="automotive_authentication_setup_dialog_cancel">کینسل</string>
   <!-- Title of the "Manage addresses" screen -->
   <string name="addresses_manage_addresses">ڈس اتے نظم کبو</string>
+  <!-- The header for the name of an address. Name represents a person's full name, typically made up of a first, middle and last name, e.g. John Joe Doe. -->
+  <string name="addresses_name">پن</string>
   <!-- The header for the city of an address -->
   <string name="addresses_city">شار</string>
   <!-- The header for the subregion of an address when "state" should be used -->
@@ -1782,8 +1806,12 @@
   <string name="addresses_country">ملک یا علاقہ</string>
   <!-- The header for the phone number of an address -->
   <string name="addresses_phone">فون</string>
+  <!-- The header for the email of an address -->
+  <string name="addresses_email">ای میل</string>
   <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The Village or Township field, specific to Malaysia is crucial for addresses in rural areas. -->
   <string name="addresses_village_township" tools:ignore="UnusedResources">خلق یا ٹاونشپ</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The Island field, used in places like the Cayman Islands and the Bahamas if an address is located on a specific island. -->
+  <string name="addresses_island" tools:ignore="UnusedResources">جزیرہ</string>
   <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is used as secondary address information (below the country level, e.g. county) in Honk Kong, Sudan, Syria, Türkiye, and as sublocality (civil entity below a locality, e.g. district) in Korea. -->
   <string name="addresses_district" tools:ignore="UnusedResources">ضلع</string>
   <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Used in cases we want to only display the word "Country" over "Country or Region". -->
@@ -1792,6 +1820,8 @@
   <string name="addresses_cancel_button">کینسل</string>
   <!-- The text for the negative button on "Delete address" dialog -->
   <string name="addressess_confirm_dialog_cancel_button">کینسل</string>
+  <!-- Label for the TextField in which user enters custom search engine name -->
+  <string name="search_add_custom_engine_name_label">پن</string>
   <!-- Label to clear site data -->
   <string name="clear_site_data">کوکیز و ویبڈس نا ڈیٹا اے مٹائفبو</string>
   <!-- Browser menu button that adds a shortcut to the home fragment -->
@@ -2130,6 +2160,13 @@
   <string name="lens_opt_out_title">پٹبو Google Lens تون</string>
   <!-- Button in the first-run Google Lens bottom sheet that leaves Google Lens without using it -->
   <string name="lens_opt_out_not_now_button">داسہ نہ</string>
+  <!-- Banner title text on the Firefox Labs screen. -->
+  <string name="firefox_labs_banner_title_2">ننا تجرباتی خاصیت اتے ہربو!</string>
+  <!--
+    Banner description text on the Firefox Labs screen. Provides information on what Firefox Labs does. %s is the name of the app (for example "Firefox Nightly").
+    Text will appear under the Firefox Labs banner title.
+  -->
+  <string name="firefox_labs_experimental_description">دافک داسکان جوڑ مرسہ و بدل مرسہ او، ہرا %s نا کاریم اتے اثر کننگ کیرہ.</string>
   <!-- The text on the dialog on the Firefox Labs screen for the negative button when toggling "on" and "off" experimental features. This is used to cancel the action and return to the previous screen. -->
   <string name="firefox_labs_dialog_cancel_button">کینسل</string>
   <!-- The text for the button that adds the signature the user has typed to the PDF. -->
