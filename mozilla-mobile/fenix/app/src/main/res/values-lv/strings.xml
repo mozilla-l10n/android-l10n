@@ -1144,12 +1144,58 @@
   <string name="alternative_app_icon_group_solid_colors">Vienkrāsains</string>
   <!-- Title for the "Gradients" group of alternative app icon variants in the icon picker screen. This group contains icons with gradient backgrounds inspired by natural light conditions. -->
   <string name="alternative_app_icon_group_gradients">Gradienti</string>
+  <!-- Title for the "Featured" group of alternative app icon variants in the icon picker screen. This group includes retro, pixel art, themed, and artist-created icons. -->
+  <string name="alternative_app_icon_group_featured">Izlase</string>
+  <!-- Title to show in alert when user selects an alternative app icon -->
+  <string name="restart_warning_dialog_title">Mainīt lietotnes ikonu?</string>
+  <!-- Message to warn users that applying an alternative app icon may require an app restart. Whether or not the app closes depends on what version of Android it is, so we use the word "may" instead of "will". %1$s is replaced by the brand name (e.g. Firefox). -->
+  <string name="restart_warning_dialog_body_2">Lietotne var tikt aizvērta. Vienkārši pieskarieties jaunajai, mirdzošajai ikonai, lai atkārtoti atvērtu %1$s.</string>
+  <!-- Message to warn users that applying an alternative app icon may require an app restart and will remove existing shortcuts because of the OS limitations. Whether or not the app closes depends on what version of Android it is, so we use the word "may" instead of "will". %1$s is replaced by the brand name (e.g. Firefox). -->
+  <string name="restart_and_shortcuts_removal_warning_dialog_body">Mainot ikonu, tiks noņemtas visas vietnes un saīsnes, ko esat saglabājis sākuma ekrānā.\n\n%1$s var tikt aizvērts. Pieskarieties jaunajai ikonai, lai to atkal atvērtu.</string>
+  <!-- Dialog button text for confirming the possible app restart and new icon selection -->
+  <string name="restart_warning_dialog_button_positive_2">Mainīt ikonu</string>
+  <!-- Dialog button text for cancelling app icon change -->
+  <string name="restart_warning_dialog_button_negative">Atcelt</string>
   <!-- Error message snackbar shown after the user tried to apply the new icon but the Android OS threw an error while updating existing app shortcuts (e.g. private mode shortcut) -->
   <string name="shortcuts_update_error">Lietotnes ikonas atjaunināšana neizdevās. Jānoņem esošās saīsnes un jāmēģina vēlreiz.</string>
+  <!--
+    Add-ons general availability nimbus message
+
+    Title of the Nimbus message for extension general availability
+  -->
+  <string name="addon_ga_message_title_2" tools:ignore="UnusedResources">Tagad pieejami jauni paplašinājumi</string>
+  <!-- Body of the Nimbus message for add-ons general availability. 'Firefox' intentionally hardcoded here -->
+  <string name="addon_ga_message_body" tools:ignore="BrandUsage,UnusedResources">Apskatiet vairāk nekā 100 jaunus paplašinājumus, kas ļauj pielāgot Firefox savu.</string>
+  <!-- Button text of the Nimbus message for extensions general availability. -->
+  <string name="addon_ga_message_button_2" tools:ignore="UnusedResources">Izpētiet paplašinājumus</string>
+  <!--
+    Extension process crash dialog to user
+
+    Title of the extension crash dialog shown to the user when enough errors have occurred with extensions and they need to be temporarily disabled
+  -->
+  <string name="extension_process_crash_dialog_title">Paplašinājumi ir īslaicīgi atspējoti</string>
+  <!--
+    This is a message shown to the user when too many errors have occurred with the extensions process and they have been disabled.
+    The user can decide if they would like to continue trying to start extensions or if they'd rather continue without them.
+    %1$s is the name of the app (for example "Firefox").
+  -->
+  <string name="extension_process_crash_dialog_message">Viens vai vairāki paplašinājumi pārstāja darboties, padarot jūsu sistēmu nestabilu. %1$s neveiksmīgi mēģināja restartēt paplašinājumu(-us).\n\nPaplašinājumi netiks restartēti pašreizējās sesijas laikā.\n\nPaplašinājumu noņemšana vai atspējošana var novērst šo problēmu.</string>
+  <!-- Button text on the extension crash dialog to prompt the user to try restarting the extensions but the dialog will reappear if it is unsuccessful again -->
+  <string name="extension_process_crash_dialog_retry_button_text" tools:ignore="UnusedResources">Mēģiniet restartēt paplašinājumus</string>
   <!-- Button text on the extension crash dialog to prompt the user to continue with all extensions disabled. -->
   <string name="extension_process_crash_dialog_disable_extensions_button_text">Turpināt ar atspējotiem paplašinājumiem</string>
   <!-- Text shown in the snackbar action button that lets the user retry an add-on operation that just failed. -->
   <string name="addon_failure_retry_action">Atkārtot</string>
+  <!--
+    Account Preferences
+
+    Preference for managing your account via accounts.firefox.com
+  -->
+  <string name="preferences_manage_account">Pārvaldīt kontu</string>
+  <!-- Summary of the preference for managing your account via accounts.firefox.com. -->
+  <string name="preferences_manage_account_summary">Mainiet paroli, pārvaldiet datu vākšanu vai dzēsiet savu kontu</string>
+  <!-- Preference for triggering sync -->
+  <string name="preferences_sync_now">Vienādot tagad</string>
   <!-- Sync preferences - Title of the error message displayed if syncing fails -->
   <string name="account_sync_error_title">Nevarēja vienādot datus</string>
   <!-- Sync preferences - Title of the error message displayed if syncing fails because the user needs to re-authenticate -->
@@ -1160,6 +1206,8 @@
   <string name="account_error_never_synced">nekad</string>
   <!-- Sync preferences - Link button in the sync error message. Clicking it retries syncing. -->
   <string name="account_sync_error_retry">Mēģināt vēlreiz</string>
+  <!-- Preference category for sync -->
+  <string name="preferences_sync_category">Izvēlieties, ko vienādot</string>
   <!-- Preference category for sync controls -->
   <string name="preferences_category_sync">Vienādotie dati</string>
   <!-- Preference title for the toggle that allows user to turn sync on or off for the device they are on -->
@@ -1178,12 +1226,32 @@
   <string name="preferences_sync_category_summary">Pārvaldīt, kas tiek vienādots visās savienotājās ierīcēs</string>
   <!-- Summary for the sync preference category, when user has disabled all synchronisation items. -->
   <string name="preferences_sync_category_no_engine_selected_summary">Pašlaik nekas netiek vienādots. Jāizvēlas, ko vienādot starp ierīcēm.</string>
+  <!-- Preference for syncing history -->
+  <string name="preferences_sync_history">Vēsture</string>
+  <!-- Preference for syncing bookmarks -->
+  <string name="preferences_sync_bookmarks">Grāmatzīmes</string>
   <!-- Preference for syncing passwords -->
   <string name="preferences_sync_logins_2">Paroles</string>
+  <!-- Preference for syncing tabs -->
+  <string name="preferences_sync_tabs_2">Atvērtās cilnes</string>
+  <!-- Preference for signing out -->
+  <string name="preferences_sign_out">Izrakstīties</string>
+  <!-- Preference displays and allows changing current FxA device name -->
+  <string name="preferences_sync_device_name">Ierīces nosaukums</string>
   <!-- Preference category for Device name -->
   <string name="preferences_device_name_category">Ierīces nosaukums</string>
   <!-- Label for the Preference that displays and allows changing current device name on Mozilla Account -->
   <string name="preferences_sync_change_device_name">Mainīt ierīces nosaukumu</string>
+  <!-- Text shown when user enters empty device name -->
+  <string name="empty_device_name_error">Ierīces nosaukuma lauks nedrīkst būt tukšs.</string>
+  <!-- Label indicating that sync is in progress -->
+  <string name="sync_syncing_in_progress">Notiek vienādošana…</string>
+  <!-- Label summary indicating that sync failed. %s is the date stamp showing last time it succeeded. -->
+  <string name="sync_failed_summary">Vienādošana neizdevās. Pēdējoreiz izdevās: %s</string>
+  <!-- Label summary showing never synced -->
+  <string name="sync_failed_never_synced_summary">Vienādošana neizdevās. Pēdējoreiz vienādots: nekad</string>
+  <!-- Label summary the date we last synced. %s is date stamp showing last time sync was completed. -->
+  <string name="sync_last_synced_summary">Pēdējoreiz vienādots: %s</string>
   <!-- Preference for syncing payment methods -->
   <string name="preferences_sync_credit_cards_2">Maksājumu veidi</string>
   <!-- Text displayed when there are no exceptions -->
