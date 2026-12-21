@@ -2363,6 +2363,28 @@
   <string name="preference_phone_feature_notification">Paziņojums</string>
   <!-- Preference for altering the persistent storage access for all websites -->
   <string name="preference_phone_feature_persistent_storage">Pastāvīga krātuve</string>
+  <!-- Preference for altering the storage access setting for all websites -->
+  <string name="preference_phone_feature_cross_origin_storage_access">Starpvietņu sīkdatnes</string>
+  <!-- Preference for altering the EME access for all websites -->
+  <string name="preference_phone_feature_media_key_system_access">DRM kontrolēts saturs</string>
+  <!-- Label that indicates that a permission must be asked always -->
+  <string name="preference_option_phone_feature_ask_to_allow">Lūgt atļauju</string>
+  <!-- Label that indicates that a permission must be blocked -->
+  <string name="preference_option_phone_feature_blocked">Bloķēts</string>
+  <!-- Label that indicates that a permission must be allowed -->
+  <string name="preference_option_phone_feature_allowed">Atļauts</string>
+  <!-- Label that indicates a permission is by the Android OS -->
+  <string name="phone_feature_blocked_by_android">Bloķēts operētājsistēmā Android</string>
+  <!-- Preference for showing a list of websites that the default configurations won't apply to them -->
+  <string name="preference_exceptions">Izņēmumi</string>
+  <!-- Summary of tracking protection preference if tracking protection is set to off -->
+  <string name="tracking_protection_off">Izslēgts</string>
+  <!-- Summary of tracking protection preference if tracking protection is set to standard -->
+  <string name="tracking_protection_standard">Parasta</string>
+  <!-- Summary of tracking protection preference if tracking protection is set to strict -->
+  <string name="tracking_protection_strict">Stingrs</string>
+  <!-- Summary of tracking protection preference if tracking protection is set to custom -->
+  <string name="tracking_protection_custom">Pielāgots</string>
   <!-- Label that indicates that video and audio autoplay is only allowed over Wi-Fi -->
   <string name="preference_option_autoplay_allowed_wifi_only2">Liegt video un skaņu tikai tad, kad tiek izmantoti mobilie dati</string>
   <!-- Label for global setting that indicates that video autoplay is allowed, but audio autoplay is blocked -->
@@ -2575,16 +2597,76 @@
   <string name="preferences_delete_browsing_data_cookies_subtitle">Jūs tiksiet izrakstīts no vairuma vietņu</string>
   <!-- Title for the downloads item in Delete browsing data -->
   <string name="preferences_delete_browsing_data_downloads">Lejupielādes</string>
+  <!-- Title for the Delete browsing data on quit preference -->
+  <string name="preferences_delete_browsing_data_on_quit">Dzēst pārlūkošanas datus, izejot no saraksta</string>
+  <!-- Summary for the Delete browsing data on quit preference. "Quit" translation should match delete_browsing_data_on_quit_action translation. -->
+  <string name="preference_summary_delete_browsing_data_on_quit_2">Automātiski dzēš pārlūkošanas datus, kad galvenajā izvēlnē atlasāt “Iziet”</string>
+  <!-- Title text of a delete browsing data dialog. -->
+  <string name="delete_history_prompt_title">Dzēšanas laika periods</string>
   <!-- Title of the confirmation dialog shown when the user deletes history. The dialog lets users pick a time range to delete. -->
   <string name="delete_history_prompt_title_2">Izdzēst vēsturi?</string>
+  <!-- Body text of a delete browsing data dialog. -->
+  <string name="delete_history_prompt_body_2">Dzēš vēsturi (arī no citām ierīcēm vienādoto vēsturi)</string>
   <!-- Message of the confirmation dialog shown when the user deletes history. History is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
   <string name="delete_history_prompt_body_3">Tas no %s izdzēsis vēsturi, tajā skaitā to, kas ir vienādota ar citām ierīcēm.</string>
+  <!-- Radio button in the delete browsing data dialog to delete history items for the last hour. -->
+  <string name="delete_history_prompt_button_last_hour">Pēdējā stunda</string>
+  <!-- Radio button in the delete browsing data dialog to delete history items for today and yesterday. -->
+  <string name="delete_history_prompt_button_today_and_yesterday">Šodien un vakar</string>
+  <!-- Radio button in the delete browsing data dialog to delete all history. -->
+  <string name="delete_history_prompt_button_everything">Viss</string>
   <!-- Dialog message to the user asking to delete browsing data. %s is the name of the app (for example "Firefox"). -->
   <string name="delete_browsing_data_prompt_message_3">%s izdzēsīs atlasītos pārlūkošanas datus.</string>
   <!-- Message of the confirmation dialog shown when the user deletes the browsing data selected in the "Delete browsing data" settings. -->
   <string name="delete_browsing_data_prompt_message_4">Izdzēst atlasītos pārlūkošanas datus?</string>
+  <!-- Text for the cancel button for the data deletion dialog -->
+  <string name="delete_browsing_data_prompt_cancel">Atcelt</string>
+  <!-- Text for the allow button for the data deletion dialog -->
+  <string name="delete_browsing_data_prompt_allow">Dzēst</string>
+  <!-- Text for the snackbar confirmation that the data was deleted -->
+  <string name="preferences_delete_browsing_data_snackbar">Pārlūkošanas dati ir dzēsti</string>
+  <!-- Text for the snackbar to show the user that the deletion of browsing data is in progress -->
+  <string name="deleting_browsing_data_in_progress">Notiek pārlūkošanas datu dzēšana…</string>
+  <!-- Dialog message to the user asking to delete all history items inside the opened group. %s is a history group name. -->
+  <string name="delete_all_history_group_prompt_message">Dzēst visas vietnes mapē “%s”</string>
+  <!-- Text for the cancel button for the history group deletion dialog -->
+  <string name="delete_history_group_prompt_cancel">Atcelt</string>
+  <!-- Text for the allow button for the history group dialog -->
+  <string name="delete_history_group_prompt_allow">Dzēst</string>
+  <!-- Text for the snackbar confirmation that the history group was deleted -->
+  <string name="delete_history_group_snackbar">Grupa dzēsta</string>
+  <!--
+    Onboarding
+
+    text to display in the snackbar once account is signed-in
+  -->
+  <string name="onboarding_firefox_account_sync_is_on">Vienādošana ir ieslēgta</string>
+  <!--
+    Onboarding theme
+
+    Text shown in snackbar when multiple tabs have been sent to device
+  -->
+  <string name="sync_sent_tabs_snackbar_2">Nosūtītās cilnes</string>
+  <!-- Text shown in snackbar when one tab has been sent to device -->
+  <string name="sync_sent_tab_snackbar_2">Cilne nosūtīta</string>
+  <!-- Text shown in snackbar when sharing tabs failed -->
+  <string name="sync_sent_tab_error_snackbar">Nevar nosūtīt</string>
+  <!-- Text shown in snackbar for the "retry" action that the user has after sharing tabs failed -->
+  <string name="sync_sent_tab_error_snackbar_action">Atkārtoti mēģināt</string>
+  <!-- Title of QR Pairing Fragment -->
+  <string name="sync_scan_code">Skenējiet kodu</string>
+  <!-- Instructions on how to access pairing -->
+  <string name="sign_in_instructions" tools:ignore="BrandUsage"><![CDATA[Savā datorā atveriet Firefox un dodieties uz <b>https://firefox.com/pair</b>.]]></string>
+  <!-- Text shown for sign in pairing when ready -->
+  <string name="sign_in_ready_for_scan">Gatavs skenēšanai</string>
   <!-- Text shown for settings option for sign with pairing -->
   <string name="sign_in_with_camera">Pieteikties ar kameru</string>
+  <!-- Text shown for settings option for sign with email -->
+  <string name="sign_in_with_email">Izmantojiet epastu</string>
+  <!-- Text shown for settings option for create new account text.'Firefox' intentionally hardcoded here. -->
+  <string name="sign_in_create_account_text" tools:ignore="BrandUsage"><![CDATA[Nav konta? <u>Izveidojiet to</u>, lai sinhronizētu Firefox starp ierīcēm.]]></string>
+  <!-- Text shown in confirmation dialog to sign out of account. %s is the name of the app (for example "Firefox"). -->
+  <string name="sign_out_confirmation_message_2">%s vairs nevienādos datus ar jūsu kontu, taču šajā ierīcē netiks dzēsti nekādi pārlūkošanas dati.</string>
   <!-- Title of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_title">Izrakstīties no sava konta?</string>
   <!-- Body of the confirmation dialog shown when the user signs out of their account -->
@@ -2593,6 +2675,18 @@
   <string name="sign_out_dialog_message_2">%s pārstās vienādot šo ierīci ar Tavu kontu. Pārlūkošanas dati paliks šajā ierīcē.</string>
   <!-- Text for the primary action button of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_confirm_button">Izrakstīties</string>
+  <!-- Option to continue signing out of account shown in confirmation dialog to sign out of account -->
+  <string name="sign_out_disconnect">Atvienoties</string>
+  <!-- Option to cancel signing out shown in confirmation dialog to sign out of account -->
+  <string name="sign_out_cancel">Atcelt</string>
+  <!-- Error message snackbar shown after the user tried to select a default folder which cannot be altered -->
+  <string name="bookmark_cannot_edit_root">Nevar rediģēt noklusējuma mapes</string>
+  <!--
+    Enhanced Tracking Protection
+
+    Preference title for enhanced tracking protection settings
+  -->
+  <string name="preference_enhanced_tracking_protection">Uzlabota izsekošanas aizsardzība</string>
   <!-- Text displayed that links to website about enhanced tracking protection -->
   <string name="preference_enhanced_tracking_protection_explanation_learn_more">Uzzināt vairāk</string>
   <!-- Accessibility text for the Standard protection information icon -->
