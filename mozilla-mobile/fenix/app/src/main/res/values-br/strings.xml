@@ -1151,8 +1151,18 @@
   <string name="opening_screen_last_tab_summary">Digeriñ en ivinell ziwezhañ</string>
   <!-- Summary for homepage preference indicating opening the homepage when re-opening the app after four hours of inactivity -->
   <string name="opening_screen_after_four_hours_of_inactivity_summary">Digeriñ er bennbajenn goude peder eurvezh</string>
+  <!--
+    Tab organization
+
+    Category header for the preferences that control how tabs are organized
+  -->
+  <string name="preferences_tab_organization">Urzhiadur an ivinelloù</string>
+  <!-- Title of the preference that allows a user to enable or disable the inactive tabs feature -->
+  <string name="preferences_inactive_tabs_toggle_title">Ivinelloù dioberiant</string>
   <!-- Summary of the preference that allows a user to enable or disable the inactive tabs feature. -->
   <string name="preferences_inactive_tabs_title">An ivinelloù n’ho peus ket gwelet e-pad div sizhun a vo dilec’hiet er lodenn dioberiant.</string>
+  <!-- Title of the preference that allows a user to enable or disable the tab groups feature -->
+  <string name="preferences_tab_groups_title">Strolladoù ivinelloù</string>
   <!--
     Studies
 
@@ -1169,6 +1179,8 @@
   <string name="add_tab">Ouzhpennañ un ivinell</string>
   <!-- Content description (not visible, for screen readers etc.): Add tab button. Adds a news tab when pressed -->
   <string name="add_private_tab">Ouzhpennañ un ivinell prevez</string>
+  <!-- Content description (not visible, for screen readers etc.): Create tab group button. Opens the create tab group sheet when pressed -->
+  <string name="create_tab_group_content_description">Krouiñ ur strollad ivinelloù</string>
   <!-- Text for the tab search bar placeholder when searching open private tabs -->
   <string name="tab_manager_search_bar_placeholder_private">Klask en hoc’h ivinelloù prevez</string>
   <!-- Text shown in the menu to view recently closed tabs -->
@@ -1232,10 +1244,57 @@
   <string name="create_tab_group_color_label">Liv</string>
   <!-- Title for adding more tabs to a tab group. -->
   <string name="add_to_tab_group_title">Ouzhpennañ da</string>
+  <!-- Content Description for "New tab group" panel. -->
+  <string name="add_to_new_tab_group_content_description">Ouzhpennañ d’ur strollad ivinelloù nevez</string>
+  <!-- Label for adding to a new tab group. -->
+  <string name="add_to_new_tab_group_title">Strollad ivinelloù nevez</string>
+  <!-- Label to add a link in a new tab inside a tab group. -->
+  <string name="contextmenu_open_in_tab_group">Digeriñ en ur strollad ivinelloù</string>
+  <plurals name="tab_group_tabs_count_subtitle">
+    <!--
+      Subtitle for the number of tabs in a tab group.
+      %1$d is the number of tabs in a tab group.
+    -->
+    <item quantity="one">%1$d ivinell</item>
+    <item quantity="two">%1$d ivinell</item>
+    <item quantity="few">%1$d ivinell</item>
+    <item quantity="many">%1$d ivinell</item>
+    <item quantity="other">%1$d ivinell</item>
+  </plurals>
+  <plurals name="add_to_exiting_tab_group_content_description">
+    <!--
+      Accessibility description for add to existing tab group.
+      %1$s is the group name, %2$d is the number of tabs, %3$s is the color name.
+    -->
+    <item quantity="one">Ouzhpennañ d’ar strollad ivinelloù %1$s, %2$d ivinell, liv %3$s</item>
+    <item quantity="two">Ouzhpennañ d’ar strollad ivinelloù %1$s, %2$d ivinell, liv %3$s</item>
+    <item quantity="few">Ouzhpennañ d’ar strollad ivinelloù %1$s, %2$d ivinell, liv %3$s</item>
+    <item quantity="many">Ouzhpennañ d’ar strollad ivinelloù %1$s, %2$d ivinell, liv %3$s</item>
+    <item quantity="other">Ouzhpennañ d’ar strollad ivinelloù %1$s, %2$d ivinell, liv %3$s</item>
+  </plurals>
+  <plurals name="expanded_tab_group_header_description">
+    <!--
+      Accessibility description for the header of an expanded tab group.
+      %1$s is the group name, %2$d is the number of tabs, %3$s is the color name.
+    -->
+    <item quantity="one">Strollad ivinelloù %1$s gant %2$d ivinell, liv %3$s</item>
+    <item quantity="two">Strollad ivinelloù %1$s gant %2$d ivinell, liv %3$s</item>
+    <item quantity="few">Strollad ivinelloù %1$s gant %2$d ivinell, liv %3$s</item>
+    <item quantity="many">Strollad ivinelloù %1$s gant %2$d ivinell, liv %3$s</item>
+    <item quantity="other">Strollad ivinelloù %1$s gant %2$d ivinell, liv %3$s</item>
+  </plurals>
+  <!-- Title for the Delete tab group confirmation dialog. -->
+  <string name="delete_tab_group_confirmation_dialog_title">Dilemel ar strollad ivinelloù?</string>
+  <!-- Text shown in the body of the Delete tab group confirmation dialog. -->
+  <string name="delete_tab_group_confirmation_dialog_body">Ar strollad a vo dilamet da viken.</string>
   <!-- Text shown on the confirm button in the Delete tab group confirmation dialog. -->
   <string name="delete_tab_group_confirmation_dialog_confirm">Dilemel ar strollad</string>
   <!-- Text shown on the cancel button in the Delete tab group confirmation dialog. -->
   <string name="delete_tab_group_confirmation_dialog_cancel">Nullañ</string>
+  <!-- Title for the Close last tab and delete tab group confirmation dialog. -->
+  <string name="close_tab_and_delete_group_confirmation_dialog_title">Serriñ an ivinell ha dilemel ar strollad?</string>
+  <!-- Text shown in the body of the Close last tab and delete tab group confirmation dialog. -->
+  <string name="close_tab_and_delete_group_confirmation_dialog_body">Ar strollad a vo dilamet da viken.</string>
   <!-- Text shown on the confirm button in the Close last tab and delete tab group confirmation dialog. -->
   <string name="close_tab_and_delete_group_confirmation_dialog_confirm">Dilemel ar strollad</string>
   <!-- Text shown on the cancel button in the Close last tab and delete tab group confirmation dialog. -->
@@ -1250,12 +1309,20 @@
   <string name="tab_groups_strip_tab_content_description">Ivinell %1$s</string>
   <!-- Text shown on the edit button for a tab group on the three dot menu -->
   <string name="tab_group_three_dot_menu_edit">Kemmañ</string>
+  <!-- Text shown on the ungroup button for a tab group on the three dot menu -->
+  <string name="tab_group_three_dot_menu_ungroup">Distrollañ</string>
   <!-- Text shown on the delete button for a tab group on the three dot menu -->
   <string name="tab_group_three_dot_menu_delete">Dilemel</string>
   <!-- Text shown on the share button for a tab group on the three dot menu -->
   <string name="tab_group_three_dot_menu_share">Rannañ</string>
   <!-- Text shown on the close button for a tab group on the three dot menu -->
   <string name="tab_group_three_dot_menu_close">Serriñ</string>
+  <!-- Title for the Ungroup tab group confirmation dialog. -->
+  <string name="ungroup_tab_group_confirmation_dialog_title">Distrollañ ar strollad ivinelloù?</string>
+  <!-- Text shown on the Don't Ask Again checkbox button in the Ungroup tab group confirmation dialog. -->
+  <string name="ungroup_tab_group_confirmation_dialog_dont_ask_again">Na c’houlenn diganin en-dro</string>
+  <!-- Text shown on the confirm button in the Ungroup tab group confirmation dialog. -->
+  <string name="ungroup_tab_group_confirmation_dialog_confirm">Distrollañ</string>
   <!-- Text shown on the cancel button in the Ungroup tab group confirmation dialog. -->
   <string name="ungroup_tab_group_confirmation_dialog_cancel">Nullañ</string>
   <!--
@@ -1299,6 +1366,13 @@
   <string name="history_multi_select_title">%1$d diuzet</string>
   <!-- Text shown when no history exists -->
   <string name="history_empty_message">Roll istor ebet amañ</string>
+  <!--
+    Downloads
+
+    Text for the snackbar to confirm that a multiple download items have been removed. %1$s is the number of removed download items.
+    %1$d is the number of items deleted.
+  -->
+  <string name="download_delete_multiple_items_snackbar_2">Elfennoù dilamet: %1$d</string>
   <!-- Title for the dialog that prompts the user to choose an app for downloading a file. -->
   <string name="download_app_dialog_title">Pellgargañ ar restr gant:</string>
   <!-- Text for the snackbar to confirm that a single download item has been removed. %1$s is the name of the download item. -->
@@ -1321,10 +1395,23 @@
   -->
   <string name="download_multi_select_title">%1$d diuzet</string>
   <!--
+    Text for the confirm button in the dialog that is shown when there is not enough storage space to download a file.
+    This button will navigate the user to the device's storage management settings.
+  -->
+  <string name="download_file_has_not_enough_storage_dialog_confirm_button_text">Merañ ar restroù</string>
+  <!--
     Text for the cancel button in the dialog that is shown when there is not enough storage space to download a file.
     This button will dismiss the dialog.
   -->
   <string name="download_file_has_not_enough_storage_dialog_cancel_button_text">Nullañ</string>
+  <plurals name="downloads_delete_dialog_title">
+    <!-- Title for the download deletion confirmation dialog. The message changes depending on how many files are selected. %d is the number of files to be deleted. -->
+    <item quantity="one">Dilemel ar restr?</item>
+    <item quantity="two">Dilemel %d restr?</item>
+    <item quantity="few">Dilemel %d restr?</item>
+    <item quantity="many">Dilemel %d restr?</item>
+    <item quantity="other">Dilemel %d restr?</item>
+  </plurals>
   <!-- Text for the button to delete a single downloaded file item -->
   <string name="download_delete_item">Dilemel</string>
   <!-- Content description for the toolbar "Navigate back" button -->
@@ -1346,6 +1433,8 @@
   <string name="download_share_url">Rannañ an URL</string>
   <!-- Text for the button to share the download file -->
   <string name="download_share_file">Rannañ ar restr</string>
+  <!-- Text for the button to rename the download file -->
+  <string name="download_rename_file">Adenvel ar restr</string>
   <!-- Alert dialog confirmation before deleting multiple download items, this is the title. -->
   <string name="download_delete_multi_select_dialog_confirmation">Ha fellout a ra deoc’h dilemel an elfennoù-mañ?</string>
   <!-- Alert dialog confirmation before deleting multiple download items, this is the positive action. -->
@@ -1354,7 +1443,16 @@
   <string name="download_delete_multi_select_dialog_cancel">Nullañ</string>
   <!-- Alert dialog confirmation before deleting a single download item or many download items, this is the negative action. -->
   <string name="download_delete_dialog_cancel">Nullañ</string>
+  <!-- Alert dialog confirmation before deleting a single download item or many download items, this is the positive action. -->
+  <string name="download_delete_dialog_confirm">Kadarnaat</string>
+  <!-- Title for the alert dialog confirmation before renaming a download item. -->
+  <string name="download_rename_dialog_title">Adenvel ar restr</string>
+  <!-- Label for the name field in the alert dialog confirmation before renaming a download item. -->
+  <string name="download_rename_dialog_label">Anv</string>
+  <string name="download_rename_dialog_confirm_button">Enrollañ</string>
   <string name="download_rename_dialog_cancel_button">Nullañ</string>
+  <!-- Title for the alert dialog when the file cannot be renamed. -->
+  <string name="download_rename_error_cannot_rename_title">Ne c’haller ket adenvel ar restr</string>
   <string name="download_rename_error_dismiss_button">Mat eo</string>
   <string name="change_file_extension_cancel_button">Nullañ</string>
   <!-- Text for the header of in progress downloads -->
