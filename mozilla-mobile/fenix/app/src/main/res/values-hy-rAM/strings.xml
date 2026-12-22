@@ -1227,6 +1227,10 @@
   <string name="preferences_enable_sync_summary_sync_disabled_2">Օգտագործվում են ձեր հաշվում պահված տվյալները։</string>
   <!-- Title of the confirmation dialog for turning sync off on the current device. -->
   <string name="preferences_turn_off_sync_dialog_title">Անջատե՞լ համաժամեցումը այս սարքի վրա:</string>
+  <!-- Message shown before turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_message">Այս սարքի տվյալները կդադարեն համաժամեցվել ձեր հաշվի հետ։ Ոչ մի տվյալ չի ջնջվի։</string>
+  <!-- Button that confirms turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_confirm">Անջատել համաժամեցումը</string>
   <!-- Summary for the sync preference category. -->
   <string name="preferences_sync_category_summary">Կառավարեք թե ինչ է համաժամեցվում ձեր բոլոր միացված սարքերում</string>
   <!-- Summary for the sync preference category, when user has disabled all synchronisation items. -->
@@ -1642,6 +1646,8 @@
   <string name="create_tab_group_content_description">Ստեղծել ներդիրների խումբ</string>
   <!-- Text for the tab search bar placeholder -->
   <string name="tab_manager_search_bar_placeholder">Որոնեք ձեր ներդիրներում</string>
+  <!-- Text for the tab search bar placeholder when searching open private tabs -->
+  <string name="tab_manager_search_bar_placeholder_private">Որոնեք ձեր գաղտնի ներդիրներում</string>
   <!-- Text shown in the menu to view recently closed tabs -->
   <string name="tab_tray_menu_recently_closed">Վերջերս փակված ներդիրներ</string>
   <!-- Text shown in the menu to select all tabs. -->
@@ -1736,6 +1742,8 @@
   <string name="create_tab_group_form_default_name">%d խումբ</string>
   <!-- Label for the tab group name field in the bottom sheet to create or edit a tab group. -->
   <string name="create_tab_group_name_label">Անուն</string>
+  <!-- Create or edit tab group: Accessibility label for the set of color options that the user can pick from to assign to the tab group. -->
+  <string name="create_tab_group_color_label">Գույն</string>
   <!-- Title for adding more tabs to a tab group. -->
   <string name="add_to_tab_group_title">Ավելացնել՝</string>
   <!-- Content Description for closing the "Add to Tab Group" panel. -->
@@ -1803,6 +1811,8 @@
     when tapped, tabs are displayed in an expanded grid or list view, taking up the full screen.
   -->
   <string name="tab_groups_strip_expand_group_content_description">Ընդարձակել՝ ներդիրները լիաէկրան ռեժիմով ցուցադրելու համար</string>
+  <!-- Content description (not visible, for screen readers etc.) for a tab's icon in the tab bar (which lists all the open tabs in the group). Tapping it switches to the corresponding tab. %1$s is the page title, or its URL when the page has no title (e.g. for the homepage, it would read "Homepage tab"). -->
+  <string name="tab_groups_strip_tab_content_description">%1$s ներդիր</string>
   <!-- Text shown on the edit button for a tab group on the three dot menu -->
   <string name="tab_group_three_dot_menu_edit">Խմբագրել</string>
   <!-- Text shown on the ungroup button for a tab group on the three dot menu -->
@@ -2678,8 +2688,12 @@
   <string name="preference_summary_delete_browsing_data_on_quit_2">Ինքնաբար ջնջում է դիտարկման տվյալները, երբ հիմնական ցանկից ընտրում եք \\«Փակել»\\:</string>
   <!-- Title text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_title">Ջնջման ենթակա ժամանակահատվածը</string>
+  <!-- Title of the confirmation dialog shown when the user deletes history. The dialog lets users pick a time range to delete. -->
+  <string name="delete_history_prompt_title_2">Ջնջե՞լ պատմությունը։</string>
   <!-- Body text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_body_2">Հեռացնում է պատմությունը (ներառյալ այլ սարքերից համաժամացված պատմությունը)</string>
+  <!-- Message of the confirmation dialog shown when the user deletes history. History is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="delete_history_prompt_body_3">Սա կջնջի %s-ի պատմությունը, ներառյալ այլ սարքերի հետ համաժամեցված պատմությունը։</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for the last hour. -->
   <string name="delete_history_prompt_button_last_hour">Վերջին մեկ ժամում</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for today and yesterday. -->
@@ -2688,6 +2702,8 @@
   <string name="delete_history_prompt_button_everything">Ամենը</string>
   <!-- Dialog message to the user asking to delete browsing data. %s is the name of the app (for example "Firefox"). -->
   <string name="delete_browsing_data_prompt_message_3">%s-ը կջնջի ընտրված դիտարկման տվյալները:</string>
+  <!-- Message of the confirmation dialog shown when the user deletes the browsing data selected in the "Delete browsing data" settings. -->
+  <string name="delete_browsing_data_prompt_message_4">Ջնջե՞լ ընտրված դիտարկման տվյալները:</string>
   <!-- Text for the cancel button for the data deletion dialog -->
   <string name="delete_browsing_data_prompt_cancel">Չեղարկել</string>
   <!-- Text for the allow button for the data deletion dialog -->
@@ -2740,6 +2756,8 @@
   <string name="sign_out_dialog_title">Դո՞ւրս գրվել հաշվից:</string>
   <!-- Body of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_message">Համաժամեցված տվյալները կմնան Ձեր հաշվում։</string>
+  <!-- Message of the confirmation dialog shown when the user signs out of their account. %s is the name of the app (for example "Firefox"). -->
+  <string name="sign_out_dialog_message_2">%s-ը կդադարեցնի այս սարքի համաժամեցումը ձեր հաշվի հետ։ Ձեր դիտարկիչի տվյալները կմնան այս սարքում։</string>
   <!-- Text for the primary action button of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_confirm_button">Դուրս գրվել</string>
   <!-- Option to continue signing out of account shown in confirmation dialog to sign out of account -->
@@ -3108,6 +3126,8 @@
   <string name="saved_login_hide_password">Թաքցնել գաղտնաբառը</string>
   <!-- Message displayed in biometric prompt displayed for authentication before allowing users to view their passwords -->
   <string name="logins_biometric_prompt_message_2">Ապակողպեք՝ դիտելու համար պահված գաղտնաբառերը</string>
+  <!-- Message displayed in the authentication prompt shown, asking the user to unlock the device in order to use autofill with saved passwords. -->
+  <string name="logins_biometric_prompt_autofill_message">Ապակողպեք՝ պահված գաղտնաբառերն օգտագործելու համար</string>
   <!-- Button for unlocking logins on the biometric lock screen -->
   <string name="logins_biometric_unlock_button">Ապակողպել</string>
   <!-- Button for leaving logins on the biometric lock screen -->
@@ -3134,6 +3154,12 @@
   <string name="saved_logins_menu_dropdown_chevron_icon_content_description_2">Տեսակավորել գաղտնաբառերի ցանկը</string>
   <!-- Label for button to import passwords from file. -->
   <string name="passwords_import_menu_button">Ներմուծել ֆայլից</string>
+  <!-- Snackbar message shown when password import finished successfully -->
+  <string name="passwords_import_snackbar_success">Ներմուծումը հաջողվեց</string>
+  <!-- Snackbar message shown when password import fails (general error, no specific reason provided) -->
+  <string name="passwords_import_snackbar_failure_general">Գաղտնաբառերը չհաջողվեց ներմուծել։ Փորձեք կրկին։</string>
+  <!-- Snackbar message shown when password import fails when the format of the import file is not supported -->
+  <string name="passwords_import_snackbar_failure_unsupported_type">Գաղտնաբառերը չհաջողվեց ներմուծել։ Ֆայլի ձևաչափը չի աջակցվում։</string>
   <!--
     Email Masks
 
@@ -3379,6 +3405,8 @@
   <string name="credit_cards_delete_card_button">Ջնջել քարտը</string>
   <!-- The text for the confirmation message of "Delete card" dialog -->
   <string name="credit_cards_delete_dialog_confirmation_2">Ջնջե՞լ քարտը</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved payment card. This card is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="credit_cards_delete_dialog_confirmation_3">Ջնջե՞լ այս քարտը %s-ից ձեր բոլոր համաժամեցված սարքերում։</string>
   <!-- The text for the positive button on "Delete card" dialog -->
   <string name="credit_cards_delete_dialog_button">Ջնջել</string>
   <!-- The title for the "Save" menu item for saving a credit card -->
@@ -3493,6 +3521,8 @@
   <string name="addresses_cancel_button">Չեղարկել</string>
   <!-- The title for the "Delete address" confirmation dialog -->
   <string name="addressess_confirm_dialog_message_2">Ջնջե՞լ այս հասցեն:</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved address. The address is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="addresses_confirm_dialog_message_3">Ջնջե՞լ այս հասցեն %s-ից ձեր բոլոր համաժամեցված սարքերում։</string>
   <!-- The text for the positive button on "Delete address" dialog -->
   <string name="addressess_confirm_dialog_ok_button">Ջնջել</string>
   <!-- The text for the negative button on "Delete address" dialog -->
@@ -3561,6 +3591,8 @@
   <string name="browser_menu_remove_from_shortcuts">Հանել դյուրանցումներից</string>
   <!-- Message in delete confirmation dialog for password -->
   <string name="login_deletion_confirmation_2">Համոզվա՞ծ եք, որ ցանկանում եք ջնջել այս գաղտնաբառը:</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved password. The password is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="login_deletion_confirmation_3">Ջնջե՞լ այս գաղտնաբառը %s-ից ձեր բոլոր համաժամեցված սարքերից։</string>
   <!-- The page title for editing a saved password. -->
   <string name="edit_2">Խմբագրել գաղտնաբառը</string>
   <!-- The page title for adding new password. -->
@@ -3595,6 +3627,8 @@
   <string name="synced_tabs_reauth">Խնդրում ենք վերահաստատել:</string>
   <!-- Text displayed when user has disabled tab syncing in Firefox Sync Account -->
   <string name="synced_tabs_enable_tab_syncing">Խնդրում ենք միացնել ներդիրի համաժամացումը:</string>
+  <!-- Message on the synced tabs page of the tabs tray, shown when the user has turned off tab syncing on this device. -->
+  <string name="synced_tabs_tab_syncing_off">Ներդիրների համաժամեցումն անջատված է։</string>
   <!-- Text displayed when user has no tabs that have been synced -->
   <string name="synced_tabs_no_tabs" tools:ignore="BrandUsage">Դուք չունեք բացված որևէ ներդիր Firefox-ի ձեր մյուս սարքերում:</string>
   <!-- Text displayed in the synced tabs screen when a user is not signed in to Firefox Sync describing Synced Tabs -->
@@ -4684,6 +4718,8 @@
   <string name="wrex_widget_wallpapers">Պաստառներ</string>
   <!-- Sports widget menu item to remove the widget from the homepage. -->
   <string name="wrex_widget_remove_widget">Հեռացնել վիջեթը</string>
+  <!-- Label shown on sports widget button to open the full calendar on the league webpage. -->
+  <string name="wrex_widget_full_calendar">Լրիվ օրացույց</string>
   <!-- Title used when sharing the team's matches page from the sports widget. %1$s is the app name (for example, "Firefox") and %2$s is the team name (for example, "Wrexham AFC"). -->
   <string name="wrex_widget_share_title">%1$s - %2$s</string>
   <!-- Sports widget match status label shown at full-time (abbreviated) - indicates the match has ended, after regulation and extra time have been played -->
