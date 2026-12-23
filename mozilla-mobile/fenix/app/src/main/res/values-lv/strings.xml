@@ -3075,18 +3075,60 @@
   <string name="preference_accessibility_force_enable_zoom">Tālummaiņa visās tīmekļa vietnēs</string>
   <!-- Summary for Accessibility Force Enable Zoom Preference -->
   <string name="preference_accessibility_force_enable_zoom_summary">Iespējojiet, lai atļautu saspiešanu un tālummaiņu pat tīmekļa vietnēs, kas neļauj veikt šo žestu.</string>
+  <!-- Saved logins sorting strategy menu item -by name- (if selected, it will sort saved logins alphabetically) -->
+  <string name="saved_logins_sort_strategy_alphabetically">Nosaukuma (A-Z)</string>
+  <!-- Saved logins sorting strategy menu item -by last used- (if selected, it will sort saved logins by last used) -->
+  <string name="saved_logins_sort_strategy_last_used">Pēdējo reizi izmantots</string>
+  <!-- Content description (not visible, for screen readers etc.) -->
+  <string name="saved_logins_menu_dropdown_chevron_icon_content_description_2">Paroļu kārtošanas izvēlne</string>
+  <!-- Label for button to import passwords from file. -->
+  <string name="passwords_import_menu_button">Importēt no datnes</string>
   <!-- Snackbar message shown when password import finished successfully -->
   <string name="passwords_import_snackbar_success">Ievietošana sekmīga</string>
   <!-- Snackbar message shown when password import fails (general error, no specific reason provided) -->
   <string name="passwords_import_snackbar_failure_general">Nevarēja ievietot paroles. Jāmēģina vēlreiz.</string>
   <!-- Snackbar message shown when password import fails when the format of the import file is not supported -->
   <string name="passwords_import_snackbar_failure_unsupported_type">Nevarēja ievietot paroles. Datnes veidols nav atbalstīts.</string>
+  <!--
+    Email Masks
+
+    Title for the Email Masks in the settings menu
+  -->
+  <string name="preferences_email_masks">Epasta maskas</string>
+  <!-- Title for the Suggest Email Masks toggle -->
+  <string name="preferences_email_masks_suggest_title">Ieteikt epasta maskas</string>
+  <!-- Summary for the Suggest Email Masks toggle. -->
+  <string name="preferences_email_masks_suggest_summary">Paslēpiet savu īsto epastu, lai aizsargātu iesūtni no surogātpasta. Dažas vietnes neatbalsta epasta maskas.</string>
   <!-- Text that links to additional information about the Email Masks -->
   <string name="preferences_email_masks_suggest_learn_more">Uzzināt vairāk</string>
+  <!-- Title for the Manage Email Masks links to Firefox Relay dashboard -->
+  <string name="preferences_email_masks_manage_title">Pārvaldīt epasta maskas</string>
+  <!-- The message displayed when a user has used all of their free-tier email masks, so now the application will choose an existing one at random. -->
+  <string name="email_masks_max_free_tier_reached">Jūs esat izmantojis savas 5 bezmaksas epasta maskas, tāpēc mēs izvēlējāmies vienu, ko varēsiet izmantot atkārtoti.</string>
+  <!-- The message displayed when there was an error with the email mask or Firefox Account services. -->
+  <string name="email_masks_error_retrieving_masks">Epasta maskas pašlaik nav pieejamas. Mēģiniet vēlreiz pēc dažām minūtēm.</string>
+  <!--
+    Firefox browser VPN (a browser-only proxy, distinct from the Mozilla VPN service)
+
+    Title for the browser VPN entry in the settings list
+  -->
+  <string name="preferences_ip_protection_title_2">Iebūvēts VPN</string>
+  <!-- Label for the BETA badge for the browser VPN entry in the settings list -->
+  <string name="preferences_ip_protection_beta_badge_label">BETA</string>
   <!-- Title for the browser VPN settings screen (displayed in the app bar) -->
   <string name="ip_protection_settings_title">Iebūvēts VPN</string>
+  <!-- Label for the browser VPN toggle on the settings screen -->
+  <string name="ip_protection_toggle_label">VPN</string>
+  <!-- Content description for the browser VPN settings screen top bar back button -->
+  <string name="ip_protection_navigate_back_button_content_description">Doties atpakaļ</string>
+  <!-- Headline for the browser VPN promo card. %s is the name of the app (for example "Firefox"). -->
+  <string name="ip_protection_promo_headline">%s iebūvētais VPN</string>
+  <!-- Body text for the browser VPN settings header, shown when no promo is running. %s is a learn more link using ip_protection_learn_more as text. -->
+  <string name="ip_protection_promo_body_2">Pārlūkojiet internetu ar papildu aizsardzību, slēpjot savu atrašanās vietu pat publiskajā Wi-Fi tīklā. %s</string>
   <!-- Link text that opens additional information about the browser VPN -->
   <string name="ip_protection_learn_more">Uzzināt vairāk</string>
+  <!-- Label for the monthly data allowance section on the browser VPN settings screen -->
+  <string name="ip_protection_data_limit_label">Mēneša datu ierobežojums</string>
   <!--
     Title for the VPN data reset upsell card that is shown when a user is using VPN without a Firefox account and their data gets refreshed.
     %1$s is the data limit in gigabytes that they are allowed to use without an account (e.g 50)
@@ -3109,12 +3151,37 @@
     %2$.1f is the total monthly allowance in GB (for example "50.0").
   -->
   <string name="ip_protection_data_limit_value_styled"><![CDATA[Atlikuši <b>%1$.1f GB</b> no %2$.1f GB]]></string>
+  <!--
+    Data usage shown on the browser VPN settings screen.
+    %1$.1f is the data remaining in GB (for example "8.3").
+    %2$.1f is the total monthly allowance in GB (for example "50.0").
+  -->
+  <string name="ip_protection_data_limit_value" tools:ignore="UnusedResources">Atlikuši %1$.1f GB no %2$.1f GB</string>
+  <!--
+    Text shown below the data usage bar describing when the monthly allowance resets.
+    %1$.0f is the total monthly data allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_data_reset_info">Katra mēneša pirmajā dienā atiestata uz %1$.0f GB.</string>
+  <!-- Header for the browser VPN `location` section -->
+  <string name="ip_protection_location_section">Atrašanās vieta</string>
+  <!-- Label for the recommended automatic location option on the browser VPN settings screen -->
+  <string name="ip_protection_location_recommended_label">Ieteicams</string>
+  <!-- Badge label shown in the menu item when the browser VPN is active -->
+  <string name="preferences_ip_protection_on">Ieslēgts</string>
+  <!-- Badge label shown in the menu item when the browser VPN is off -->
+  <string name="preferences_ip_protection_off">Izslēgts</string>
+  <!-- Badge label shown in the menu item while the browser VPN is connecting -->
+  <string name="ip_protection_menu_connecting">Savienojas…</string>
+  <!-- Badge label shown in the menu item when the browser VPN is paused -->
+  <string name="ip_protection_menu_paused">Apturēta</string>
   <!-- Badge label shown in the menu item when the browser VPN has an error -->
   <string name="ip_protection_menu_error">Kļūda</string>
   <!-- Badge label shown in the VPN menu item when the user is eligible for the feature but needs to authenticate / authorize to enable it. Tapping the badge opens the VPN settings screen. -->
   <string name="ip_protection_menu_try_vpn_cta_2">Izmēģināt</string>
   <!-- Badge label shown in the VPN menu item when the user is eligible for the feature but needs to authenticate / authorize to enable it -->
   <string name="ip_protection_menu_try_vpn_cta">Izmēģini bez maksas</string>
+  <!-- Content description for the chevron button that opens the browser VPN settings screen -->
+  <string name="ip_protection_navigate_settings">Atvērt VPN iestatījumus</string>
   <!-- Label shown next to the browser protection icon in the address bar when the browser VPN turns off -->
   <string name="ip_protection_toolbar_pill_label_off">VPN izslēgts</string>
   <!-- Accessibility description for the browser VPN pill in the address bar when the VPN has turned off -->
