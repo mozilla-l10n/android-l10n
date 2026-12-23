@@ -2753,7 +2753,7 @@
   <!-- Text shown for settings option for sign with pairing -->
   <string name="sign_in_with_camera">Pieteikties ar kameru</string>
   <!-- Text shown for settings option for sign with email -->
-  <string name="sign_in_with_email">Izmantojiet epastu</string>
+  <string name="sign_in_with_email">Tā vietā izmantot e-pastu</string>
   <!-- Text shown for settings option for create new account text.'Firefox' intentionally hardcoded here. -->
   <string name="sign_in_create_account_text" tools:ignore="BrandUsage"><![CDATA[Nav konta? <u>Izveidojiet to</u>, lai sinhronizētu Firefox starp ierīcēm.]]></string>
   <!-- Text shown in confirmation dialog to sign out of account. %s is the name of the app (for example "Firefox"). -->
@@ -3094,19 +3094,19 @@
 
     Title for the Email Masks in the settings menu
   -->
-  <string name="preferences_email_masks">Epasta maskas</string>
+  <string name="preferences_email_masks">E-pasta aizsegi</string>
   <!-- Title for the Suggest Email Masks toggle -->
-  <string name="preferences_email_masks_suggest_title">Ieteikt epasta maskas</string>
+  <string name="preferences_email_masks_suggest_title">Ieteikt e-pasta aizsegus</string>
   <!-- Summary for the Suggest Email Masks toggle. -->
-  <string name="preferences_email_masks_suggest_summary">Paslēpiet savu īsto epastu, lai aizsargātu iesūtni no surogātpasta. Dažas vietnes neatbalsta epasta maskas.</string>
+  <string name="preferences_email_masks_suggest_summary">Paslēp savu īsto e-pasta adresi, lai aizsargātu iesūtni no mēstulēm! Dažas vietnes neatbalsta e-pasta aizsegus.</string>
   <!-- Text that links to additional information about the Email Masks -->
   <string name="preferences_email_masks_suggest_learn_more">Uzzināt vairāk</string>
   <!-- Title for the Manage Email Masks links to Firefox Relay dashboard -->
-  <string name="preferences_email_masks_manage_title">Pārvaldīt epasta maskas</string>
+  <string name="preferences_email_masks_manage_title">Pārvaldīt e-pasta aizsegus</string>
   <!-- The message displayed when a user has used all of their free-tier email masks, so now the application will choose an existing one at random. -->
-  <string name="email_masks_max_free_tier_reached">Jūs esat izmantojis savas 5 bezmaksas epasta maskas, tāpēc mēs izvēlējāmies vienu, ko varēsiet izmantot atkārtoti.</string>
+  <string name="email_masks_max_free_tier_reached">Tu izmanto savas 5 bezmaksas e-pasta aizsegus, tāpēc mēs izvēlējāmies vienu, ko varēsi atkārtoti izmantot.</string>
   <!-- The message displayed when there was an error with the email mask or Firefox Account services. -->
-  <string name="email_masks_error_retrieving_masks">Epasta maskas pašlaik nav pieejamas. Mēģiniet vēlreiz pēc dažām minūtēm.</string>
+  <string name="email_masks_error_retrieving_masks">E-pasta aizsegi pašlaik nav pieejami. Jāmēģina vēlreiz pēc dažām minūtēm.</string>
   <!--
     Firefox browser VPN (a browser-only proxy, distinct from the Mozilla VPN service)
 
@@ -3182,10 +3182,44 @@
   <string name="ip_protection_menu_try_vpn_cta">Izmēģini bez maksas</string>
   <!-- Content description for the chevron button that opens the browser VPN settings screen -->
   <string name="ip_protection_navigate_settings">Atvērt VPN iestatījumus</string>
+  <!--
+    Subtitle shown below the VPN label in menus when the monthly data allowance is exhausted.
+    %1$d is the total monthly allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_menu_limit_reached">Sasniegts %1$d GB ierobežojums</string>
+  <!--
+    Error message shown on the browser VPN settings screen when the monthly data allowance is exhausted.
+    %1$d is the total monthly allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_data_limit_reached_description">Jūs esat izmantojis visus %1$d GB no saviem VPN datiem. Piekļuve tiks atiestatīta nākamajā mēnesī.</string>
+  <!-- Label shown next to the browser protection icon in the address bar when the browser VPN is active -->
+  <string name="ip_protection_toolbar_pill_label">VPN ieslēgts</string>
+  <!-- Accessibility description for the browser VPN pill in the address bar when the VPN has been activated -->
+  <string name="ip_protection_toolbar_pill_description">VPN ir aktīvs.</string>
   <!-- Label shown next to the browser protection icon in the address bar when the browser VPN turns off -->
   <string name="ip_protection_toolbar_pill_label_off">VPN izslēgts</string>
   <!-- Accessibility description for the browser VPN pill in the address bar when the VPN has turned off -->
   <string name="ip_protection_toolbar_pill_description_off">VPN ir izslēgts.</string>
+  <!-- Label for the button that starts the browser VPN authentication or authorization flow on the settings screen -->
+  <string name="ip_protection_get_started">Sākt darbu</string>
+  <!-- Label for the "connecting" state of the button that starts the browser VPN authentication or authorization flow on the settings screen -->
+  <string name="ip_protection_connecting">Notiek savienojuma izveide…</string>
+  <!-- Headline for the browser VPN onboarding card. %s is the name of the app (for example "Firefox"). -->
+  <string name="ip_protection_onboarding_card_headline">Izmēģiniet %s iebūvēto VPN</string>
+  <!--
+    The body of the VPN onboarding card.
+    %1$s is a link using ip_protection_onboarding_body_link (“Browse with extra protection”) as text. It links to a support article about VPN on Firefox.
+    %2$d is the total monthly allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_onboarding_body">%1$s, slēpjot savu atrašanās vietu pat publiskajā Wi-Fi tīklā. Saņemiet %2$d GB bez maksas katru mēnesi.</string>
+  <!-- Used as text for a link in ip_protection_onboarding_body. Make sure to adapt capitalization if the link is in the middle of the sentence. -->
+  <string name="ip_protection_onboarding_body_link">Pārlūkojiet ar papildu aizsardzību</string>
+  <!--
+    The body of the VPN onboarding card for a promotion that provides unlimited data bandwidth for a certain time.
+    %1$s is a localized date (for example "Jun 9") indicating the end of the promotional period.
+    %2$s is a link using ip_protection_onboarding_body_link_promo (“Learn more”) as text. It links to a support article about VPN on Firefox.
+  -->
+  <string name="ip_protection_onboarding_body_promo">Ieslēdziet to, lai padarītu pārlūkošanu privātāku un grūtāk izsekotu. Izmēģiniet to tūlīt, lai iegūtu neierobežotu joslas platumu, izmantojot %1$s. %2$s</string>
   <!--
     The body of the VPN onboarding card when the user qualifies for using VPN without signing in to a Mozilla account
     %1$d is the amount of free data in GB available without signing in (for example "5").
@@ -3195,10 +3229,25 @@
   <string name="ip_protection_onboarding_body_no_fxa">Ieslēdz, lai padarītu pārlūkošanu privātāku un grūtāk izsekojamu! Izmēģini to ar %1$d GB bezmaksas datiem vai piesakies, lai iegūtu %2$d GB! %3$s</string>
   <!-- Used as text for a link in ip_protection_onboarding_body. Make sure to adapt capitalization if the link is in the middle of the sentence. -->
   <string name="ip_protection_onboarding_body_link_promo">Uzzināt vairāk</string>
+  <!-- Label for the dismiss button on the onboarding bottom sheet. -->
+  <string name="ip_protection_onboarding_not_now_button">Ne tagad</string>
+  <!-- Snackbar (in-app pop-up notification) text to signal the browser VPN connection error -->
+  <string name="ip_protection_connection_error_snackbar">Nevarēja izveidot savienojumu ar VPN. Mēģiniet vēlreiz pēc dažām minūtēm.</string>
   <!-- Snackbar (in-app pop-up notification) text to signal the VPN location has been reset due to the previously selected VPN location being no longer available. -->
   <string name="ip_protection_location_selection_reset_snackbar">Atlasītā VPN atrašanās vieta nav pieejama. Pārslēgts uz ieteicamo atrašanās vietu.</string>
+  <!--
+    Snackbar (in-app pop-up notification) text to signal the browser VPN has reached the monthly data limit.
+    %1$d is the total monthly allowance in GB (for example "50").
+  -->
+  <string name="ip_protection_data_limit_reached_snackbar">Izmantoti %1$d GB VPN datu. Piekļuve tiks atiestatīta nākamajā mēnesī.</string>
   <!-- Snackbar (in-app pop-up notification) action button text that takes the user to the VPN settings screen. -->
   <string name="ip_protection_open_settings_snackbar_action">Iestatījumi</string>
+  <!-- Description shown on the browser VPN settings screen prompting the user to turn the VPN on. -->
+  <string name="ip_protection_settings_description" tools:ignore="UnusedResources">Ieslēdziet VPN, lai padarītu pārlūkošanu privātāku un grūtāk izsekojamu.</string>
+  <!-- Title shown on the browser VPN settings screen for location selection section. -->
+  <string name="ip_protection_location_title" tools:ignore="UnusedResources">Atrašanās vieta</string>
+  <!-- Label for the Recommended server location option which is automatically selected by the browser. -->
+  <string name="ip_protection_recommended_location" tools:ignore="UnusedResources">Ieteicams</string>
   <!-- Description for an unavailable VPN location in the location list. -->
   <string name="ip_protection_location_unavailable_description">Nepieejams</string>
   <!-- Preference and title for managing the settings for payment methods -->
@@ -3241,8 +3290,70 @@
   <string name="addresses_add_address">Pievienot adresi</string>
   <!-- Title of the "Edit address" screen -->
   <string name="addresses_edit_address">Labot adresi</string>
+  <!-- The header for the subregion of an address when "province" should be used -->
+  <string name="addresses_province">Rajons</string>
+  <!-- The header for the zip code of an address -->
+  <string name="addresses_zip">Pasta indekss</string>
+  <!-- The header for the country or region of an address -->
+  <string name="addresses_country">Valsts vai reģions</string>
+  <!-- The header for the phone number of an address -->
+  <string name="addresses_phone">Tālrunis</string>
+  <!-- The header for the email of an address -->
+  <string name="addresses_email">E-pasta adrese</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is used for addresses in Iran, Mexico. -->
+  <string name="addresses_neighborhood" tools:ignore="UnusedResources">Apkaime</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The Village or Township field, specific to Malaysia is crucial for addresses in rural areas. -->
+  <string name="addresses_village_township" tools:ignore="UnusedResources">Ciemats vai pilsēta</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The Island field, used in places like the Cayman Islands and the Bahamas if an address is located on a specific island. -->
+  <string name="addresses_island" tools:ignore="UnusedResources">Sala</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The Townland field, specific to Ireland is a specific type of land division used in rural areas. -->
+  <string name="addresses_townland" tools:ignore="UnusedResources">Pilsētas apkaime</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is used as secondary address information (below the country level, e.g. county) in Honk Kong, Sudan, Syria, Türkiye, and as sublocality (civil entity below a locality, e.g. district) in Korea. -->
+  <string name="addresses_district" tools:ignore="UnusedResources">Rajons</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Used in the United Kingdom, Norway and Sweden -->
+  <string name="addresses_post_town" tools:ignore="UnusedResources">Pasta pilsēta</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is used as a tertiary address information (below the state level, e.g. Tasmania in Australia -->
+  <string name="addresses_suburb" tools:ignore="UnusedResources">Priekšpilsēta</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. This specific field is crucial for addressing in regions where county lines play a key role in postal services. -->
+  <string name="addresses_county" tools:ignore="UnusedResources">Apgabals</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Significant in places where parishes are used for local administration and addressing. Ensures users can specify parish details for better autofill accuracy. Used in Barbados and Jamaica. -->
+  <string name="addresses_parish" tools:ignore="UnusedResources">Ciems</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Essential for addresses in countries like Japan where prefectures are a major administrative division. -->
+  <string name="addresses_prefecture" tools:ignore="UnusedResources">Prefektūra</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Allowing users to specify a particular area within a city or region. Used in Hong Kong -->
+  <string name="addresses_area" tools:ignore="UnusedResources">Apgabals</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The header for the Do/Si of the address. Do/Si refers to provincial level divisions, pertinent to addresses in South Korea. -->
+  <string name="addresses_do_si" tools:ignore="UnusedResources">Do/Si</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Used in countries like Nicaragua and Colombia where departments are a key administrative division. -->
+  <string name="addresses_department" tools:ignore="UnusedResources">Nodaļa</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Essential for addresses in the United Arab Emirates. -->
+  <string name="addresses_emirate" tools:ignore="UnusedResources">Emirāts</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Relevant for addresses in countries like Russia and Ukraine. -->
+  <string name="addresses_oblast" tools:ignore="UnusedResources">Apgabals</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The PIN (Postal Index Number) field, used in India is a code representing a specific area. -->
+  <string name="addresses_pin" tools:ignore="UnusedResources">Piespraust</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. The postal code field is universally used in address forms to specify the area code for mail sorting. -->
+  <string name="addresses_postal_code" tools:ignore="UnusedResources">Pasta indekss</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. the Eircode field, specific to Ireland is a unique postal code system that helps in precise location identification. -->
+  <string name="addresses_eircode" tools:ignore="UnusedResources">Eirkode</string>
+  <!-- Label for an address field (e.g. mailing address) used as part of the form autofill feature. Used in cases we want to only display the word "Country" over "Country or Region". -->
+  <string name="addresses_country_only" tools:ignore="UnusedResources">Valsts</string>
+  <!-- The text for the "Save" button for saving an address -->
+  <string name="addresses_save_button">Saglabāt</string>
+  <!-- The text for the "Cancel" button for cancelling adding, updating or deleting an address -->
+  <string name="addresses_cancel_button">Atcelt</string>
+  <!-- The title for the "Delete address" confirmation dialog -->
+  <string name="addressess_confirm_dialog_message_2">Vai dzēst šo adresi?</string>
   <!-- Message of the confirmation dialog shown when the user deletes a saved address. The address is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
   <string name="addresses_confirm_dialog_message_3">Izdzēst šo adresi no %s visās Tavās vienādotajās ierīcēs?</string>
+  <!-- The text for the positive button on "Delete address" dialog -->
+  <string name="addressess_confirm_dialog_ok_button">Dzēst</string>
+  <!-- The text for the negative button on "Delete address" dialog -->
+  <string name="addressess_confirm_dialog_cancel_button">Atcelt</string>
+  <!-- The text for the "Save address" menu item for saving an address -->
+  <string name="address_menu_save_address">Saglabāt adresi</string>
+  <!-- The text for the "Delete address" menu item for deleting an address -->
+  <string name="address_menu_delete_address">Dzēst adresi</string>
   <!-- Title of the Add search engine screen -->
   <string name="search_engine_add_custom_search_engine_title">Pievienot meklētāju</string>
   <!-- Content description (not visible, for screen readers etc.): Title for the button that navigates to add new engine screen -->
@@ -3251,16 +3362,42 @@
   <string name="search_engine_edit_custom_search_engine_title">Labot meklētāju</string>
   <!-- Text for the menu button to edit a search engine -->
   <string name="search_engine_edit">Labot</string>
+  <!-- Text for the menu button to delete a search engine -->
+  <string name="search_engine_delete">Dzēst</string>
+  <!-- Label for the TextField in which user enters custom search engine name -->
+  <string name="search_add_custom_engine_name_label">Nosaukums</string>
   <!-- Placeholder text shown in the Search Engine Name text field before a user enters text -->
   <string name="search_add_custom_engine_name_hint_2">Meklētāja nosaukums</string>
   <!-- Label for the TextField in which user enters custom search engine URL -->
   <string name="search_add_custom_engine_url_label">Meklēšanas virknes URL</string>
+  <!-- Placeholder text shown in the Search String TextField before a user enters text -->
+  <string name="search_add_custom_engine_search_string_hint_2">Meklēšanai izmantojamais URL</string>
+  <!-- Description text for the Search String TextField. The %s is part of the string -->
+  <string name="search_add_custom_engine_search_string_example" formatted="false">Aizstājiet vaicājumu ar “%s”. Piemērs: https://www.google.com/search?q=%s</string>
+  <!-- Accessibility description for the form in which details about the custom search engine are entered -->
+  <string name="search_add_custom_engine_form_description">Pielāgotas meklētājprogrammas informācija</string>
   <!-- Label for the TextField in which user enters custom search engine suggestion URL -->
   <string name="search_add_custom_engine_suggest_url_label">Meklēšanas ieteikumu API (izvēles)</string>
   <!-- Placeholder text shown in the Search Suggestion String TextField before a user enters text -->
   <string name="search_add_custom_engine_suggest_string_hint">Meklēšanas ieteikumu API URL</string>
+  <!-- Description text for the Search Suggestion String TextField. The %s is part of the string -->
+  <string name="search_add_custom_engine_suggest_string_example_2" formatted="false">Aizstājiet vaicājumu ar “%s”. Piemērs:\nhttps://suggestqueries.google.com/complete/search?client=firefox&amp;q=%s</string>
+  <!-- The text for the "Save" button for saving a custom search engine -->
+  <string name="search_custom_engine_save_button">Saglabāt</string>
+  <!-- Text shown when a user leaves the name field empty -->
+  <string name="search_add_custom_engine_error_empty_name">Ievadiet meklētāja nosaukumu</string>
+  <!-- Text shown when a user leaves the search string field empty -->
+  <string name="search_add_custom_engine_error_empty_search_string">Ievadiet meklēšanas virkni</string>
+  <!-- Text shown when a user leaves out the required template string -->
+  <string name="search_add_custom_engine_error_missing_template">Pārbaudiet, vai meklēšanas virkne atbilst parauga formātam</string>
+  <!-- Heading for the instructions to allow a permission -->
+  <string name="phone_feature_blocked_intro">Lai to atļautu:</string>
+  <!-- First step for the allowing a permission -->
+  <string name="phone_feature_blocked_step_settings">1. Dodieties uz Android iestatījumiem</string>
   <!-- Second step for the allowing a permission -->
   <string name="phone_feature_blocked_step_permissions"><![CDATA[2. Jāpiesit <b>Atļaujas</b>]]></string>
+  <!-- Third step for the allowing a permission (%1$s is the permission name, for example "Camera"). -->
+  <string name="phone_feature_blocked_step_feature"><![CDATA[3. Pārslēdziet <b>%1$s</b> uz Ieslēgts]]></string>
   <!-- Label to clear site data -->
   <string name="clear_site_data">Notīrīt sīkdatnes un vietņu datus</string>
   <!-- Confirmation message for a dialog confirming if the user wants to delete all the permissions for all sites -->
@@ -3269,8 +3406,12 @@
   <string name="confirm_clear_permissions_site">Vai tiešām notīrīt šīs vietnes atļaujas?</string>
   <!-- Confirmation message for a dialog confirming if the user wants to set default value a permission for a site -->
   <string name="confirm_clear_permission_site">Vai tiešām noņemt šai vietnei šo atļauju?</string>
+  <!-- label shown when there are not site exceptions to show in the site exception settings -->
+  <string name="no_site_exceptions">Nav vietņu izņēmumu</string>
   <!-- Browser menu button that adds a shortcut to the home fragment -->
   <string name="browser_menu_add_to_shortcuts">Pievienot īsceļiem</string>
+  <!-- Browser menu button that removes a shortcut from the home fragment -->
+  <string name="browser_menu_remove_from_shortcuts">Noņemt no saīsnēm</string>
   <!-- Message in delete confirmation dialog for password -->
   <string name="login_deletion_confirmation_2">Vai tiešām izdzēst šo paroli?</string>
   <!-- Message of the confirmation dialog shown when the user deletes a saved password. The password is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
@@ -3279,6 +3420,12 @@
   <string name="edit_2">Labot paroli</string>
   <!-- The page title for adding new password. -->
   <string name="add_login_2">Pievienot paroli</string>
+  <!-- Error text displayed underneath the password field when it is in an error case. -->
+  <string name="saved_login_password_required_2">Ievadiet paroli</string>
+  <!-- The error message in add login view when username field is blank. -->
+  <string name="saved_login_username_required_2">Ievadiet lietotājvārdu</string>
+  <!-- The error message in add login view when hostname field is blank. -->
+  <string name="saved_login_hostname_required" tools:ignore="UnusedResources">Nepieciešams resursdatora nosaukums</string>
   <!-- Text displayed when user has disabled tab syncing in Firefox Sync Account -->
   <string name="synced_tabs_enable_tab_syncing">Lūgums iespējot ciļņu vienādošanu.</string>
   <!-- Message on the synced tabs page of the tabs tray, shown when the user has turned off tab syncing on this device. -->
