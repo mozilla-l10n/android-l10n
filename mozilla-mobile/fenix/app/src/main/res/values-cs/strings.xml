@@ -3421,6 +3421,8 @@
   <string name="credit_cards_delete_card_button">Odstranit kartu</string>
   <!-- The text for the confirmation message of "Delete card" dialog -->
   <string name="credit_cards_delete_dialog_confirmation_2">Odstranit kartu?</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved payment card. This card is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="credit_cards_delete_dialog_confirmation_3">Chcete tuto kartu odstranit z aplikace %s na všech svých synchronizovaných zařízeních?</string>
   <!-- The text for the positive button on "Delete card" dialog -->
   <string name="credit_cards_delete_dialog_button">Smazat</string>
   <!-- The title for the "Save" menu item for saving a credit card -->
@@ -3459,6 +3461,8 @@
   <string name="automotive_authentication_setup_dialog_set_up_now">Nastavit</string>
   <!-- Secondary button of the dialog shown on Android Automotive OS (in cars). Tapping closes the dialogue and cancels the action that triggered the dialogue. -->
   <string name="automotive_authentication_setup_dialog_cancel">Zrušit</string>
+  <!-- Title of the authentication prompt shown on Android Automotive OS (in cars) before allowing users to sign in to their account, which syncs their saved passwords and payment methods to the car -->
+  <string name="automotive_authentication_sign_in_prompt_title">Odemkněte a přihlaste se</string>
   <!-- Title of PIN verification dialog to direct users to re-enter their device credentials to access their credit cards -->
   <string name="credit_cards_biometric_prompt_message_pin">Odemkněte zařízení</string>
   <!-- Message displayed in biometric prompt for authentication, before allowing users to use their stored payment method information -->
@@ -3533,6 +3537,8 @@
   <string name="addresses_cancel_button">Zrušit</string>
   <!-- The title for the "Delete address" confirmation dialog -->
   <string name="addressess_confirm_dialog_message_2">Smazat tuto adresu?</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved address. The address is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="addresses_confirm_dialog_message_3">Chcete tuto adresu smazat z aplikace %s na všech svých synchronizovaných zařízeních?</string>
   <!-- The text for the positive button on "Delete address" dialog -->
   <string name="addressess_confirm_dialog_ok_button">Smazat</string>
   <!-- The text for the negative button on "Delete address" dialog -->
@@ -3601,6 +3607,8 @@
   <string name="browser_menu_remove_from_shortcuts">Odebrat ze zkratek</string>
   <!-- Message in delete confirmation dialog for password -->
   <string name="login_deletion_confirmation_2">Opravdu chcete smazat toto heslo?</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved password. The password is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="login_deletion_confirmation_3">Chcete toto heslo smazat z aplikace %s na všech synchronizovaných zařízeních?</string>
   <!-- The page title for editing a saved password. -->
   <string name="edit_2">Upravit heslo</string>
   <!-- The page title for adding new password. -->
@@ -3635,6 +3643,8 @@
   <string name="synced_tabs_reauth">Proveďte prosím znovu své ověření.</string>
   <!-- Text displayed when user has disabled tab syncing in Firefox Sync Account -->
   <string name="synced_tabs_enable_tab_syncing">Zapněte nejdříve synchronizaci panelů.</string>
+  <!-- Message on the synced tabs page of the tabs tray, shown when the user has turned off tab syncing on this device. -->
+  <string name="synced_tabs_tab_syncing_off">Synchronizace panelů je vypnuta.</string>
   <!-- Text displayed when user has no tabs that have been synced -->
   <string name="synced_tabs_no_tabs" tools:ignore="BrandUsage">Ve vašich zařízeních nejsou otevřené žádné panely.</string>
   <!-- Text displayed in the synced tabs screen when a user is not signed in to Firefox Sync describing Synced Tabs -->
@@ -4178,6 +4188,27 @@
     <item quantity="many">Tento týden bylo zablokováno %1$d sledujících prvků</item>
     <item quantity="other">Tento týden bylo zablokováno %1$d sledujících prvků</item>
   </plurals>
+  <plurals name="trackers_blocked_panel_num_trackers_blocked_last_30_days">
+    <!--
+      Text for displaying the number of trackers blocked in the last 30 days in the trackers blocked panel. Tapping it opens the protections dashboard.
+      %1$d is the number of trackers blocked in the last 30 days.
+    -->
+    <item quantity="one">Za posledních 30 dní byl zablokován %1$d sledovací prvek</item>
+    <item quantity="few">Za posledních 30 dní byly zablokovány %1$d sledovací prvky</item>
+    <item quantity="other">Za posledních 30 dní bylo zablokováno %1$d sledovacích prvků</item>
+  </plurals>
+  <!-- Protections dashboard - Header displayed next to the back arrow button. Only shown in the detailed view for a tracker category. Indicates the user can tap the arrow to go back to the dashboard. -->
+  <string name="protections_dashboard_title">Nástěnka ochrany soukromí</string>
+  <!--
+    Protections dashboard - Category details (empty state). Message displayed no tracker domains have been recorded yet for the category the user selected.
+    %1$s is the app name (for example, "Firefox").
+  -->
+  <string name="protections_dashboard_tracker_category_no_details">%1$s nyní zaznamenává domény, na kterých blokuje sledovací prvky. Při procházení se vám zobrazí zde.</string>
+  <!--
+    Protections dashboard - Category details (empty state) for fingerprinters. Message displayed when no domains of known fingerprinters have been recorded. Domains of suspected fingerprinters are never recorded, but they are included in the number of blocked fingerprinters.
+    %1$s is the app name (for example, "Firefox").
+  -->
+  <string name="protections_dashboard_fingerprinters_no_details">%1$s zde zobrazuje domény známých služeb vytvářejících otisk prohlížeče, které blokuje. Podezřelé služby se započítávají, ale jejich domény se nezaznamenávají.</string>
   <!--
     Description text for a dialog confirming whether the user wants to delete all data for current site.
     %s is a placeholder for the base domain of website.
