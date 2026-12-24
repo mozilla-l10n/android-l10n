@@ -3348,7 +3348,7 @@
   <!-- Description for an unavailable VPN location in the location list. -->
   <string name="ip_protection_location_unavailable_description">Nedostupná</string>
   <!-- Error message shown when the selected browser VPN location is unavailable. -->
-  <string name="ip_protection_location_unavailable">Poloha není dostupná. Zvolte jiné umístění.</string>
+  <string name="ip_protection_location_unavailable">Umístění není dostupné. Zvolte jiné umístění.</string>
   <!-- Snackbar (in-app pop-up notification) text shown when the previously selected browser VPN location is unavailable and the recommended location was used instead. -->
   <string name="ip_protection_location_unavailable_recommended_snackbar" tools:ignore="UnusedResources">Vybrané umístění VPN není dostupné. Připojeno k doporučenému umístění.</string>
   <!-- Title for the card shown to the user when we are unable to fetch server locations -->
@@ -4209,6 +4209,42 @@
     %1$s is the app name (for example, "Firefox").
   -->
   <string name="protections_dashboard_fingerprinters_no_details">%1$s zde zobrazuje domény známých služeb vytvářejících otisk prohlížeče, které blokuje. Podezřelé služby se započítávají, ale jejich domény se nezaznamenávají.</string>
+  <plurals name="protections_dashboard_blocked_social_media_trackers">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked social media trackers.
+      %1$d is the number of blocked social media trackers.
+    -->
+    <item quantity="one">Zablokován %1$d sledovací prvek sociálních sítí</item>
+    <item quantity="few">Zablokovány %1$d sledovací prvky sociálních sítí</item>
+    <item quantity="other">Zablokováno %1$d sledovacích prvků sociálních sítí</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_fingerprinters">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked fingerprinters.
+      %1$d is the number of blocked fingerprinters.
+    -->
+    <item quantity="one">Zablokováno %1$d vytváření otisku prohlížeče</item>
+    <item quantity="few">Zablokovány %1$d vytváření otisku prohlížeče</item>
+    <item quantity="other">Zablokováno %1$d vytváření otisku prohlížeče</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_tracking_content">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked tracking content.
+      %1$d is the number of blocked tracking content items.
+    -->
+    <item quantity="one">Zablokován %1$d sledující obsah</item>
+    <item quantity="few">Zablokovány %1$d sledující obsahy</item>
+    <item quantity="other">Zablokováno %1$d sledujících obsahů</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_cryptominers">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked cryptominers.
+      %1$d is the number of blocked cryptominers.
+    -->
+    <item quantity="one">Zablokována %1$d těžba kryptoměn</item>
+    <item quantity="few">Zablokovány %1$d těžby kryptoměn</item>
+    <item quantity="other">Zablokováno %1$d těžeb kryptoměn</item>
+  </plurals>
   <!--
     Description text for a dialog confirming whether the user wants to delete all data for current site.
     %s is a placeholder for the base domain of website.
@@ -4233,6 +4269,8 @@
   <string name="connection_security_panel_verified_by">Ověřilo %s</string>
   <!-- Content description (not visible, for screen readers etc.) for the handle used to drag the protections dashboard to the bottom of the screen and close it. -->
   <string name="tracker_protections_dashboard_close_handlebar_content_description">Zavřít nástěnku</string>
+  <!-- Button in the protections dashboard. Tapping it opens a screen where the user can confirm they want to delete all past cookies and site data. -->
+  <string name="tracker_protections_dashboard_clear_cookies_and_site_data">Vymazat cookies a uložená data</string>
   <!--
     Text for the connection security panel when the site uses a QWAC.
     %s is a placeholder for the organization for which the certificate was issued.
@@ -4726,6 +4764,29 @@
     Name of the football club shown in the Wrexham widget header, the Wrexham wallpapers section title and the title of shared match pages. Wrexham AFC is a football club from Wrexham, Wales. “Wrexham AFC” is the club’s name. Use the name the club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
   -->
   <string name="wrexham_afc_team_name">Wrexham AFC</string>
+  <!--
+    Title of the sports widget, displayed when the user is being onboarded to the wrexham widget.
+    %1$s is the team name (for example, "Wrexham AFC")..
+  -->
+  <string name="wrex_widget_onboarding_title">Mějte přehled o týmu %1$s</string>
+  <!--
+    Body of the sports widget, displayed when the user is being onboarded to the Wrexham widget.
+    Includes results, live scores for the Wrexham AFC club.
+  -->
+  <string name="wrex_widget_onboarding_description">Získejte živé informace o zápasech a další informace.</string>
+  <!-- Label for the button in the Wrexham sports widget. -->
+  <string name="wrex_widget_get_started">Začít</string>
+  <!--
+    Title of the sports widget, displayed when the current season is over and there are no upcoming matches. Similar to the expression
+    "until next time" used at the end of a show, it uses playful language and the match "kick-off" reference to convey that the widget will be
+    back with matches and standings when the next season starts.
+  -->
+  <string name="wrex_widget_offboarding_title">Do dalšího výkopu</string>
+  <!--
+    Body of the sports widget, displayed when the current season is over and there are no upcoming matches. Conveys the user should come back
+    later for match information (when the next season starts).
+  -->
+  <string name="wrex_widget_offboarding_description">Informace o příštím zápase najdete později</string>
   <!-- Label shown on the sports widget scoreboard when a match is currently being played live. -->
   <string name="wrex_widget_match_live">ŽIVĚ</string>
   <!-- Label shown on the sports widget match status badge when the start of a match has been delayed. -->
