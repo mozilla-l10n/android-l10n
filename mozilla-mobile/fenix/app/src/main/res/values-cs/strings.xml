@@ -57,6 +57,8 @@
   <string name="tab_manager_empty_synced_tabs_page_header">Získejte panely z jakéhokoliv zařízení</string>
   <!-- The supplementary text displayed on the synced tabs page when the user is not logged into an account. -->
   <string name="tab_manager_empty_synced_tabs_page_description">Pro správu synchronizovaných panelů ze všech vašich zařízení se přihlaste.</string>
+  <!-- Message displayed on the synced tabs section, displayed when the view is empty because the user is not signed in. Signing in populates the section with the list of tabs open on the user's other devices. -->
+  <string name="tab_manager_empty_synced_tabs_page_description_2">Přihlaste se a zobrazte si otevřené panely ze svých zařízení.</string>
   <!-- The action text displayed on the synced tabs page when the user is not logged into an account, prompting the user to sign into their account. When clicked, it takes the user to the account sign-in flow. -->
   <string name="tab_manager_empty_synced_tabs_page_sign_in_cta">Přihlásit se</string>
   <!-- Text for the button used to show all stories -->
@@ -157,6 +159,8 @@
   <string name="recent_tabs_show_all">Zobrazit vše</string>
   <!-- Text for button in synced tab card that opens synced tabs tray -->
   <string name="recent_tabs_see_all_synced_tabs_button_text">Zobrazit synchronizované panely</string>
+  <!-- Text for the button in Synced tabs banner, displayed on the homepage. Tapping it opens the list of tabs open on the user's other devices. -->
+  <string name="recent_tabs_view_open_tabs_from_other_devices">Zobrazit otevřené panely z ostatních zařízení</string>
   <!-- Accessibility description for device icon used for recent synced tab -->
   <string name="recent_tabs_synced_device_icon_content_description">Synchronizované zařízení</string>
   <!-- Text for the dropdown menu to remove a recent synced tab from the homescreen -->
@@ -194,6 +198,8 @@
   <string name="edit_menu_items_extensions_cannot_be_moved_into_more">Rozšíření nelze přesunout do sekce „Více“</string>
   <!-- Alert message shown in the "Edit menu items" screen when the user tries to hide the last item shown in a menu section, which would leave the section empty. -->
   <string name="edit_menu_items_section_cannot_be_empty">Sekce nemůže být prázdná</string>
+  <!-- Alert message shown in the "Edit menu items" screen when the user tries to hide an item of the browser menu which cannot be hidden. -->
+  <string name="edit_menu_items_item_cannot_be_hidden">Toto tlačítko nabídky nelze skrýt</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the Back, Forward, Share and Refresh buttons. Read aloud after "Section", followed by the button names ("Section “Page controls”: Back, Forward, Share, Refresh"). -->
   <string name="browser_menu_section_page_controls">Ovládací prvky stránky</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the page tools (Bookmark page, Find in page, Desktop site, Extensions, etc.). Read aloud after "Section", followed by the tool names ("Section “Tools”: Bookmark page, Find in page…"). -->
@@ -305,6 +311,10 @@
   <string name="browser_close_main_menu_handlebar_content_description">Zavřít nabídku</string>
   <!-- Content description (not visible, used by screen readers, etc.) for the heading of the menu opened from the customize menu screen to preview pending changes. It is read before the menu items. The items are shown for preview only and do nothing when tapped. -->
   <string name="browser_menu_preview_heading_content_description">Náhled nabídky. Položky zde nelze použít.</string>
+  <!-- Content description (not visible, for screen readers etc.) for the handle that can be dragged or double-tapped to close the custom menu preview panel. -->
+  <string name="browser_close_custom_menu_preview_handlebar_content_description">Zavřít náhled vlastní nabídky</string>
+  <!-- Content description (not visible, for screen readers etc.) for the handle that can be dragged or double-tapped to close the browser options panel. This options panel is displayed in simplified versions of the browser only (known as "custom tabs") and is equivalent to the main menu in the regular browser. -->
+  <string name="browser_custom_tab_menu_handlebar_content_description_2">Zavřít nabídku prohlížeče</string>
   <!-- Content description (not visible, for screen readers etc.) for bottom sheet handlebar custom tab menu. -->
   <string name="browser_custom_tab_menu_handlebar_content_description">Zavřít seznam s nabídkou pro vlastní panel</string>
   <!-- URL bar indicator shown on a cached version of the website, when the tab is reloading, but the content is not live yet -->
@@ -1053,6 +1063,8 @@
   <string name="browser_menu_customize_homepage">Přizpůsobit</string>
   <!-- Title for the customize home screen section with sponsored shortcuts. -->
   <string name="customize_toggle_contile">Sponzorované zkratky</string>
+  <!-- Label for the Customize Home preference toggle that shows or hides the Wrexham widget on the homepage. The widget shows matches and scores for the Wrexham AFC football club, which is a football club from Wrexham, Wales. “Wrexham AFC” is the club’s name. Use the name the club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”. -->
+  <string name="customize_toggle_wrexham_widget">Widget Wrexham AFC</string>
   <!--
     Wallpapers
 
@@ -1203,12 +1215,24 @@
   <string name="preferences_sync_category">Vyberte, co chcete synchronizovat</string>
   <!-- Preference category for sync controls -->
   <string name="preferences_category_sync">Synchronizované údaje</string>
+  <!-- Title of the section in account settings that lists the types of data (bookmarks, history, passwords...) the user can choose to sync. These choices only apply to the current device. -->
+  <string name="preferences_category_sync_2">Nastavení synchronizace na tomto zařízení</string>
+  <!-- Body of the sync update banner in account settings. Explains that the user's sync preferences affect only the current device. -->
+  <string name="per_device_sync_notice_message">Vaše volby synchronizace nyní platí pouze pro toto zařízení.</string>
+  <!-- Link in the sync update banner that opens a support page about how Sync choices work across devices. -->
+  <string name="per_device_sync_notice_learn_more">Zjistit více</string>
   <!-- Preference title for the toggle that allows user to turn sync on or off for the device they are on -->
   <string name="preferences_enable_sync_title">Synchronizovat toto zařízení</string>
   <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is on. -->
   <string name="preferences_enable_sync_summary_sync_enabled">Vaše data jsou zálohována a k dispozici na synchronizovaných zařízeních.</string>
   <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is off. It explains where synced data comes from. -->
   <string name="preferences_enable_sync_summary_sync_disabled_2">Používají se data uložená ve vašem účtu.</string>
+  <!-- Title of the confirmation dialog for turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_title">Vypnout synchronizaci na tomto zařízení?</string>
+  <!-- Message shown before turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_message">Data na tomto zařízení se přestanou synchronizovat s vaším účtem. Nebudou smazána žádná data.</string>
+  <!-- Button that confirms turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_confirm">Vypnout synchronizaci</string>
   <!-- Summary for the sync preference category. -->
   <string name="preferences_sync_category_summary">Spravujte obsah, který se synchronizuje na vašich připojených zařízeních</string>
   <!-- Summary for the sync preference category, when user has disabled all synchronisation items. -->
@@ -1626,6 +1650,8 @@
   <string name="create_tab_group_content_description">Vytvořit skupinu panelů</string>
   <!-- Text for the tab search bar placeholder -->
   <string name="tab_manager_search_bar_placeholder">Vyhledávání v panelech</string>
+  <!-- Text for the tab search bar placeholder when searching open private tabs -->
+  <string name="tab_manager_search_bar_placeholder_private">Hledat v anonymních panelech</string>
   <!-- Text shown in the menu to view recently closed tabs -->
   <string name="tab_tray_menu_recently_closed">Nedávno zavřené panely</string>
   <!-- Text shown in the menu to select all tabs. -->
