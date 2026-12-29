@@ -4202,6 +4202,22 @@
     <item quantity="one">%1$d بارماق ئىزى توسۇلدى</item>
     <item quantity="other">%1$d بارماق ئىزى توسۇلدى</item>
   </plurals>
+  <plurals name="protections_dashboard_blocked_tracking_content">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked tracking content.
+      %1$d is the number of blocked tracking content items.
+    -->
+    <item quantity="one">%1$d ئىز لاش مەزمۇنى توسۇلدى</item>
+    <item quantity="other">%1$d ئىز لاش مەزمۇنى توسۇلدى</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_cryptominers">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked cryptominers.
+      %1$d is the number of blocked cryptominers.
+    -->
+    <item quantity="one">%1$d شىفىرلىق پۇل قازغۇچ توسۇلدى</item>
+    <item quantity="other">%1$d شىفىرلىق پۇل قازغۇچ توسۇلدى</item>
+  </plurals>
   <!--
     Description text for a dialog confirming whether the user wants to delete all data for current site.
     %s is a placeholder for the base domain of website.
@@ -4226,6 +4242,8 @@
   <string name="connection_security_panel_verified_by">دەلىللىگۈچى %s</string>
   <!-- Content description (not visible, for screen readers etc.) for the handle used to drag the protections dashboard to the bottom of the screen and close it. -->
   <string name="tracker_protections_dashboard_close_handlebar_content_description">باشقۇرۇش تاختىسىنى تاقاش</string>
+  <!-- Button in the protections dashboard. Tapping it opens a screen where the user can confirm they want to delete all past cookies and site data. -->
+  <string name="tracker_protections_dashboard_clear_cookies_and_site_data">ساقلانما ۋە تور بېكەت سانلىق مەلۇماتىنى ئۆچۈرىدۇ</string>
   <!--
     Text for the connection security panel when the site uses a QWAC.
     %s is a placeholder for the organization for which the certificate was issued.
@@ -4713,6 +4731,35 @@
   <string name="terms_of_use_prompt_body_line_two_alternative" tools:ignore="UnusedResources">سىز %1$s ھەققىدە مول بىلىمگە ئېرىشەلەيسىز.</string>
   <!-- Link text for terms_of_use_prompt_body_line_two_alternative that links to a site with more information about the Terms of Use -->
   <string name="terms_of_use_prompt_body_line_two_alternative_link" tools:ignore="UnusedResources">بۇ جاي</string>
+  <!--
+    Sports widget
+
+    Name of the football club shown in the Wrexham widget header, the Wrexham wallpapers section title and the title of shared match pages. Wrexham AFC is a football club from Wrexham, Wales. “Wrexham AFC” is the club’s name. Use the name the club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+  -->
+  <string name="wrexham_afc_team_name">Wrexham AFC</string>
+  <!--
+    Title of the sports widget, displayed when the user is being onboarded to the wrexham widget.
+    %1$s is the team name (for example, "Wrexham AFC")..
+  -->
+  <string name="wrex_widget_onboarding_title">%1$s كوماندىسىنىڭ ئەھۋالىنى كۆزىتىدۇ</string>
+  <!--
+    Body of the sports widget, displayed when the user is being onboarded to the Wrexham widget.
+    Includes results, live scores for the Wrexham AFC club.
+  -->
+  <string name="wrex_widget_onboarding_description">شۇئان مۇسابىقە يېڭىلانما ئۇچۇرى ۋە باشقىلارغا ئېرىشىدۇ.</string>
+  <!-- Label for the button in the Wrexham sports widget. -->
+  <string name="wrex_widget_get_started">باشلايلى</string>
+  <!--
+    Title of the sports widget, displayed when the current season is over and there are no upcoming matches. Similar to the expression
+    "until next time" used at the end of a show, it uses playful language and the match "kick-off" reference to convey that the widget will be
+    back with matches and standings when the next season starts.
+  -->
+  <string name="wrex_widget_offboarding_title">كېيىنكى مۇسابىقە باشلانغۇچە</string>
+  <!--
+    Body of the sports widget, displayed when the current season is over and there are no upcoming matches. Conveys the user should come back
+    later for match information (when the next season starts).
+  -->
+  <string name="wrex_widget_offboarding_description">سەل تۇرۇپ قايتىپ كېلىپ كېيىنكى مۇسابىقىنى تەكشۈرۈڭ</string>
   <!-- Label shown on the sports widget scoreboard when a match is currently being played live. -->
   <string name="wrex_widget_match_live">شۇئان</string>
   <!-- Label shown on the sports widget match status badge when the start of a match has been delayed. -->
@@ -4725,6 +4772,8 @@
   <string name="wrex_widget_match_canceled">بىكار قىلىندى</string>
   <!-- Sports widget action label to refresh match data after an error. -->
   <string name="wrex_widget_error_refresh">يېڭىلا</string>
+  <!-- Sports widget menu item that opens the team's matches and results page. -->
+  <string name="wrex_widget_matches_and_results">مۇسابىقە ۋە نەتىجە</string>
   <!-- Sports widget menu item to view the team's match results. -->
   <string name="wrex_widget_results">نەتىجە</string>
   <!-- Sports widget menu item to view the league standings table. -->
@@ -4733,6 +4782,10 @@
   <string name="wrex_widget_wallpapers">تام قەغىزى</string>
   <!-- Sports widget menu item to remove the widget from the homepage. -->
   <string name="wrex_widget_remove_widget">ئەپچىنى چىقىرىۋەت</string>
+  <!-- Label shown on sports widget button to open the full calendar on the league webpage. -->
+  <string name="wrex_widget_full_calendar">تولۇق يىلنامە</string>
+  <!-- Title used when sharing the team's matches page from the sports widget. %1$s is the app name (for example, "Firefox") and %2$s is the team name (for example, "Wrexham AFC"). -->
+  <string name="wrex_widget_share_title">%1$s - %2$s</string>
   <!-- Sports widget match status label shown at full-time (abbreviated) - indicates the match has ended, after regulation and extra time have been played -->
   <string name="wrex_widget_match_full_time_short">ئاخىرقى مۇسابىقە</string>
   <!-- Sports widget match status label shown during half-time of a match. -->
@@ -4856,6 +4909,10 @@
   <string name="lens_opt_out_description">Google Lens دىن نەتىجىگە ئېرىشىش ئۈچۈن بىر سۈرەت تاللاڭ ياكى كامېرايىڭىزنى ئىشلىڭ.</string>
   <!-- Text of the link in the first-run Google Lens bottom sheet that opens the Search settings page -->
   <string name="lens_opt_out_settings_link">Google Lens تەڭشىكى</string>
+  <!-- Button in Google Lens panel (first run). Tapping it confirms the user wants to proceed with Google Lens, which closes the panel and opens the camera app on the device. -->
+  <string name="lens_opt_out_try_google_lens_button">Google Lens نى سىناپ بېقىڭ</string>
+  <!-- Button in the Google Lens panel (first run). Tapping it dismisses the Google Lens panel and opens the QR code scanner instead. -->
+  <string name="lens_opt_out_scan_qr_code_button">QR كودىنى تارا</string>
   <!-- Button in the first-run Google Lens bottom sheet that dismisses it and starts the camera -->
   <string name="lens_opt_out_try_it_now_button">ھازىر سىنا</string>
   <!-- Button in the first-run Google Lens bottom sheet that leaves Google Lens without using it -->
