@@ -3530,6 +3530,8 @@
   <string name="addresses_cancel_button">Anuluj</string>
   <!-- The title for the "Delete address" confirmation dialog -->
   <string name="addressess_confirm_dialog_message_2">Czy usunąć ten adres?</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved address. The address is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="addresses_confirm_dialog_message_3">Czy usunąć ten adres z\u00a0przeglądarki %s na wszystkich synchronizowanych urządzeniach?</string>
   <!-- The text for the positive button on "Delete address" dialog -->
   <string name="addressess_confirm_dialog_ok_button">Usuń</string>
   <!-- The text for the negative button on "Delete address" dialog -->
@@ -3598,6 +3600,8 @@
   <string name="browser_menu_remove_from_shortcuts">Usuń ze skrótów</string>
   <!-- Message in delete confirmation dialog for password -->
   <string name="login_deletion_confirmation_2">Czy na pewno usunąć to hasło?</string>
+  <!-- Message of the confirmation dialog shown when the user deletes a saved password. The password is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="login_deletion_confirmation_3">Czy usunąć to hasło z\u00a0przeglądarki %s na wszystkich synchronizowanych urządzeniach?</string>
   <!-- The page title for editing a saved password. -->
   <string name="edit_2">Edycja hasła</string>
   <!-- The page title for adding new password. -->
@@ -3632,6 +3636,8 @@
   <string name="synced_tabs_reauth">Uwierzytelnij się ponownie.</string>
   <!-- Text displayed when user has disabled tab syncing in Firefox Sync Account -->
   <string name="synced_tabs_enable_tab_syncing">Włącz synchronizację kart.</string>
+  <!-- Message on the synced tabs page of the tabs tray, shown when the user has turned off tab syncing on this device. -->
+  <string name="synced_tabs_tab_syncing_off">Synchronizacja kart jest wyłączona.</string>
   <!-- Text displayed when user has no tabs that have been synced -->
   <string name="synced_tabs_no_tabs" tools:ignore="BrandUsage">Brak otwartych kart w\u00a0Firefoksach na innych urządzeniach.</string>
   <!-- Text displayed in the synced tabs screen when a user is not signed in to Firefox Sync describing Synced Tabs -->
@@ -4163,9 +4169,39 @@
       Text for displaying the number of trackers blocked this week in the trackers blocked panel.
       %1$d is a placeholder for the number of trackers blocked this week.
     -->
-    <item quantity="one">W tym tygodniu zablokowano %1$d element śledzący</item>
-    <item quantity="few">W tym tygodniu zablokowano %1$d elementy śledzące</item>
-    <item quantity="other">W tym tygodniu zablokowano %1$d elementów śledzących</item>
+    <item quantity="one">W\u00a0tym tygodniu zablokowano %1$d\u00a0element śledzący</item>
+    <item quantity="few">W\u00a0tym tygodniu zablokowano %1$d elementy śledzące</item>
+    <item quantity="other">W\u00a0tym tygodniu zablokowano %1$d elementów śledzących</item>
+  </plurals>
+  <plurals name="trackers_blocked_panel_num_trackers_blocked_last_30_days">
+    <!--
+      Text for displaying the number of trackers blocked in the last 30 days in the trackers blocked panel. Tapping it opens the protections dashboard.
+      %1$d is the number of trackers blocked in the last 30 days.
+    -->
+    <item quantity="one">Przez ostatnie 30 dni zablokowano %1$d\u00a0element śledzący</item>
+    <item quantity="few">Przez ostatnie 30 dni zablokowano %1$d elementy śledzące</item>
+    <item quantity="other">Przez ostatnie 30 dni zablokowano %1$d elementów śledzących</item>
+  </plurals>
+  <!-- Protections dashboard - Header displayed next to the back arrow button. Only shown in the detailed view for a tracker category. Indicates the user can tap the arrow to go back to the dashboard. -->
+  <string name="protections_dashboard_title">Panel ochrony</string>
+  <!--
+    Protections dashboard - Category details (empty state). Message displayed no tracker domains have been recorded yet for the category the user selected.
+    %1$s is the app name (for example, "Firefox").
+  -->
+  <string name="protections_dashboard_tracker_category_no_details">%1$s rejestruje teraz domeny, w\u00a0których blokuje elementy śledzące. Będą one wyświetlane w\u00a0tym miejscu.</string>
+  <!--
+    Protections dashboard - Category details (empty state) for fingerprinters. Message displayed when no domains of known fingerprinters have been recorded. Domains of suspected fingerprinters are never recorded, but they are included in the number of blocked fingerprinters.
+    %1$s is the app name (for example, "Firefox").
+  -->
+  <string name="protections_dashboard_fingerprinters_no_details">W\u00a0tym miejscu %1$s wyświetla domeny znanych elementów śledzących przez zbieranie informacji o\u00a0konfiguracji, które zablokował. Podejrzane elementy tego typu są uwzględniane w\u00a0liczbie blokad, ale ich domeny nie są rejestrowane.</string>
+  <plurals name="protections_dashboard_blocked_cross_site_cookies">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked cross-site tracking cookies.
+      %1$d is the number of blocked cross-site tracking cookies.
+    -->
+    <item quantity="one">Zablokowano %1$d\u00a0ciasteczko śledzące między witrynami</item>
+    <item quantity="few">Zablokowano %1$d ciasteczka śledzące między witrynami</item>
+    <item quantity="other">Zablokowano %1$d ciasteczek śledzących między witrynami</item>
   </plurals>
   <!--
     Description text for a dialog confirming whether the user wants to delete all data for current site.
@@ -4191,6 +4227,8 @@
   <string name="connection_security_panel_verified_by">Zweryfikowane przez: %s</string>
   <!-- Content description (not visible, for screen readers etc.) for the handle used to drag the protections dashboard to the bottom of the screen and close it. -->
   <string name="tracker_protections_dashboard_close_handlebar_content_description">Zamknij panel</string>
+  <!-- Button in the protections dashboard. Tapping it opens a screen where the user can confirm they want to delete all past cookies and site data. -->
+  <string name="tracker_protections_dashboard_clear_cookies_and_site_data">Usuń ciasteczka i\u00a0dane witryny</string>
   <!--
     Text for the connection security panel when the site uses a QWAC.
     %s is a placeholder for the organization for which the certificate was issued.
