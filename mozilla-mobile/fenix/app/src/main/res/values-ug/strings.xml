@@ -1227,6 +1227,10 @@
   <string name="preferences_enable_sync_summary_sync_disabled_2">ھېسابىڭىزدىكى ساقلانغان ئۇچۇرنى ئىشلىتىدۇ.</string>
   <!-- Title of the confirmation dialog for turning sync off on the current device. -->
   <string name="preferences_turn_off_sync_dialog_title">بۇ ئۈسكۈنىدە قەدەمداشنى تاقامدۇ؟</string>
+  <!-- Message shown before turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_message">بۇ ئۈسكۈنىدىكى سانلىق مەلۇمات ھېسابىڭىز بىلەن قەدەمداشلاشنى توختىتىدۇ. ھېچقانداق سانلىق مەلۇمات ئۆچۈرۈلمەيدۇ.</string>
+  <!-- Button that confirms turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_confirm">قەدەمداشلاشنى تاقا</string>
   <!-- Summary for the sync preference category. -->
   <string name="preferences_sync_category_summary">باغلانغان بارلىق ئۈسكۈنىلەردە قەدەمداشلىنىدىغاننى باشقۇرىدۇ</string>
   <!-- Summary for the sync preference category, when user has disabled all synchronisation items. -->
@@ -1642,6 +1646,8 @@
   <string name="create_tab_group_content_description">بەتكۈچ گۇرۇپپىسى قۇر</string>
   <!-- Text for the tab search bar placeholder -->
   <string name="tab_manager_search_bar_placeholder">بەتكۈچ ئىزدەيدۇ</string>
+  <!-- Text for the tab search bar placeholder when searching open private tabs -->
+  <string name="tab_manager_search_bar_placeholder_private">شەخسىي بەتكۈچىڭىزنى ئىزدەيدۇ</string>
   <!-- Text shown in the menu to view recently closed tabs -->
   <string name="tab_tray_menu_recently_closed">يېقىندا تاقالغان بەتكۈچلەر</string>
   <!-- Text shown in the menu to select all tabs. -->
@@ -1736,6 +1742,8 @@
   <string name="create_tab_group_form_default_name">%d-گۇرۇپپا</string>
   <!-- Label for the tab group name field in the bottom sheet to create or edit a tab group. -->
   <string name="create_tab_group_name_label">ئىسمى</string>
+  <!-- Create or edit tab group: Accessibility label for the set of color options that the user can pick from to assign to the tab group. -->
+  <string name="create_tab_group_color_label">رەڭ</string>
   <!-- Title for adding more tabs to a tab group. -->
   <string name="add_to_tab_group_title">قوش</string>
   <!-- Content Description for closing the "Add to Tab Group" panel. -->
@@ -1803,6 +1811,8 @@
     when tapped, tabs are displayed in an expanded grid or list view, taking up the full screen.
   -->
   <string name="tab_groups_strip_expand_group_content_description">بەتكۈچنى پۈتۈن ئېكراندا كۆرسىتىش ئۈچۈن يايىدۇ</string>
+  <!-- Content description (not visible, for screen readers etc.) for a tab's icon in the tab bar (which lists all the open tabs in the group). Tapping it switches to the corresponding tab. %1$s is the page title, or its URL when the page has no title (e.g. for the homepage, it would read "Homepage tab"). -->
+  <string name="tab_groups_strip_tab_content_description">%1$s بەتكۈچ</string>
   <!-- Text shown on the edit button for a tab group on the three dot menu -->
   <string name="tab_group_three_dot_menu_edit">تەھرىر</string>
   <!-- Text shown on the ungroup button for a tab group on the three dot menu -->
@@ -2678,8 +2688,12 @@
   <string name="preference_summary_delete_browsing_data_on_quit_2">باش تىزىملىكتىن «چېكىن» نى تاللىغاندا توركۆرگۈ سانلىق مەلۇماتلىرىنى ئاپتوماتىك ئۆچۈرىدۇ</string>
   <!-- Title text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_title">ئۆچۈرىدىغان ۋاقىت دائىرىسى</string>
+  <!-- Title of the confirmation dialog shown when the user deletes history. The dialog lets users pick a time range to delete. -->
+  <string name="delete_history_prompt_title_2">تارىخنى ئۆچۈرەمدۇ؟</string>
   <!-- Body text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_body_2">تارىخ خاتىرىسى (باشقا ئۈسكۈنىلەردىن قەدەمداشلىغان تارىخ خاتىرىسىنىمۇ ئۆز ئىچىگە ئالىدۇ) نى ئۆچۈرىدۇ</string>
+  <!-- Message of the confirmation dialog shown when the user deletes history. History is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="delete_history_prompt_body_3">بۇ مەشغۇلات %s دىن تارىخ خاتىرىسىنى ئۆچۈرىدۇ، باشقا ئۈسكۈنىدىن قەدەمداشلىغان تارىخ خاتىرىسىنىمۇ ئۆز ئىچىگە ئالىدۇ.</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for the last hour. -->
   <string name="delete_history_prompt_button_last_hour">ئاخىرقى سائەت</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for today and yesterday. -->
@@ -2688,6 +2702,8 @@
   <string name="delete_history_prompt_button_everything">ھەممىسى</string>
   <!-- Dialog message to the user asking to delete browsing data. %s is the name of the app (for example "Firefox"). -->
   <string name="delete_browsing_data_prompt_message_3">%s تاللانغان توركۆرگۈ زىيارەت سانلىق مەلۇماتلىرىنى ئۆچۈرۈۋېتىدۇ.</string>
+  <!-- Message of the confirmation dialog shown when the user deletes the browsing data selected in the "Delete browsing data" settings. -->
+  <string name="delete_browsing_data_prompt_message_4">تاللىغان زىيارەت سانلىق مەلۇماتىنى ئۆچۈرەمدۇ؟</string>
   <!-- Text for the cancel button for the data deletion dialog -->
   <string name="delete_browsing_data_prompt_cancel">ۋاز كەچ</string>
   <!-- Text for the allow button for the data deletion dialog -->
@@ -2740,6 +2756,8 @@
   <string name="sign_out_dialog_title">ھېسابىڭىزدىن تىزىمدىن چىقامدۇ؟</string>
   <!-- Body of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_message">قەدەمداشلانغان سانلىق مەلۇمات ھېسابىڭىزدا ساقلىنىدۇ.</string>
+  <!-- Message of the confirmation dialog shown when the user signs out of their account. %s is the name of the app (for example "Firefox"). -->
+  <string name="sign_out_dialog_message_2">%s بۇ ئۈسكۈنىنى ھېساباتىڭىز بىلەن قەدەمداشلاشنى توختىتىدۇ. زىيارەت سانلىق مەلۇماتىڭىز بۇ ئۈسكۈنىدە ساقلىنىدۇ.</string>
   <!-- Text for the primary action button of the confirmation dialog shown when the user signs out of their account -->
   <string name="sign_out_dialog_confirm_button">تىزىمدىن چىق</string>
   <!-- Option to continue signing out of account shown in confirmation dialog to sign out of account -->
@@ -2771,6 +2789,8 @@
   </plurals>
   <!-- Text shown on the trackers blocked card when no trackers have been blocked yet -->
   <string name="trackers_blocked_empty">قوغدالدىڭىز</string>
+  <!-- Blocked trackers badge: Option displayed if the user long-presses the badge. Tapping it removes the badge (hides it from view). Screen readers also use it to describe the long press, as in “Double tap and hold to Remove”. -->
+  <string name="trackers_blocked_menu_item_remove">چىقىرىۋەت</string>
   <!-- Text shown below the trackers blocked card with typing animation -->
   <string name="help_catch_trackers">ئىزلىغۇچىنى تۇتۇشقا ياردەم قىلىڭ</string>
   <!-- Preference for enhanced tracking protection for the standard protection settings -->
@@ -3108,6 +3128,8 @@
   <string name="saved_login_hide_password">ئىم يوشۇر</string>
   <!-- Message displayed in biometric prompt displayed for authentication before allowing users to view their passwords -->
   <string name="logins_biometric_prompt_message_2">ساقلانغان پارولىڭىزنى كۆرۈش ئۈچۈن قۇلۇپ ئېچىڭ</string>
+  <!-- Message displayed in the authentication prompt shown, asking the user to unlock the device in order to use autofill with saved passwords. -->
+  <string name="logins_biometric_prompt_autofill_message">ساقلانغان ئىمنى ئىشلىتىشتە قۇلۇپ ئېچىش كېرەك</string>
   <!-- Button for unlocking logins on the biometric lock screen -->
   <string name="logins_biometric_unlock_button">قۇلۇپ ئاچ</string>
   <!-- Button for leaving logins on the biometric lock screen -->
@@ -3134,6 +3156,10 @@
   <string name="saved_logins_menu_dropdown_chevron_icon_content_description_2">ئىم تىزىملىكىنى تەرتىپلە</string>
   <!-- Label for button to import passwords from file. -->
   <string name="passwords_import_menu_button">ھۆججەتتىن ئەكىر</string>
+  <!-- Snackbar message shown when password import finished successfully -->
+  <string name="passwords_import_snackbar_success">مۇۋەپپەقىيەتلىك ئەكىرىلدى</string>
+  <!-- Snackbar message shown when password import fails (general error, no specific reason provided) -->
+  <string name="passwords_import_snackbar_failure_general">ئىم ئەكىرەلمەيدۇ. قايتا سىناڭ.</string>
   <!--
     Email Masks
 
