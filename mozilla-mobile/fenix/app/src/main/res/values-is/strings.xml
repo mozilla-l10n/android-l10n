@@ -355,6 +355,12 @@
   <string name="browser_menu_default_banner_subtitle_2">Hraður, persónulegur og hannaður fyrir þig.</string>
   <!-- Button in the banner prompting the user to set Firefox as their default browser (tapping it sets the app as default browser on the device) -->
   <string name="browser_menu_default_banner_button">Gera sjálfgefið</string>
+  <!-- Title text in a banner displayed within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_title">Valmynd sem hentar þér</string>
+  <!-- Subtext in a banner within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_subtitle">Breyttu röðinni eða feldu það sem þú notar ekki.</string>
+  <!-- Label of the button in a banner within the menu to promote the customize menu feature. Tapping it opens the screen where the user can customize the menu. -->
+  <string name="browser_menu_customize_banner_button">Sérsníða valmynd</string>
   <!--
     Extensions management fragment
 
@@ -367,6 +373,10 @@
     Content description for the translate page toolbar button that opens the translations dialog when no translation has occurred.
   -->
   <string name="browser_toolbar_translate">Þýða síðu</string>
+  <!-- Accessibility description for the toolbar button displayed when the page the user is on has a video that can be opened in a picture-in-picture window -->
+  <string name="browser_toolbar_picture_in_picture">Mynd-í-mynd</string>
+  <!-- Accessibility description for the toolbar button displayed while the current page's video is playing in a picture-in-picture window. Tapping the button closes that window. -->
+  <string name="browser_toolbar_picture_in_picture_close">Loka mynd-í-mynd</string>
   <!-- CFR description for the browser toolbar describing the "Shake to summarize feature" -->
   <string name="browser_toolbar_summarize_cfr_description">Hristu tækið til að gera samantekt þessarar síðu á örfáum sekúndum. ⚡️</string>
   <!--
@@ -421,6 +431,10 @@
   <string name="ai_controls_voice_search_title">Raddleit</string>
   <!-- Description for the voice search AI feature toggle -->
   <string name="ai_controls_voice_search_description">Hljóði er umbreytt í texta með Google Speech þjónustum.</string>
+  <!-- Title for the listen to page AI feature toggle -->
+  <string name="ai_controls_listen_to_page_title">Hlusta á síðu</string>
+  <!-- Description for the listen to page AI feature toggle -->
+  <string name="ai_controls_listen_to_page_description">Tækið þitt gæti notað gervigreind til að lesa upphátt. Texti og hljóð eru samt leynileg.</string>
   <!-- Title for the block AI enhancements confirmation dialog -->
   <string name="ai_controls_block_dialog_title">Loka á AI-endurbætur?</string>
   <!-- Body text for the block AI enhancements confirmation dialog. %1$s is the name of the app (for example "Firefox"). -->
@@ -620,6 +634,14 @@
   <string name="nova_onboarding_sync_subtitle">Fáðu bókamerkin þín, lykilorð og fleira af hvaða tæki sem er á augabragði. Persónuupplýsingar þínar eru öruggar með dulritun.</string>
   <!-- Sync onboarding button. -->
   <string name="nova_onboarding_sync_button">Hefja samstillingu</string>
+  <!-- Title of onboarding pairing card. Displayed when installing Firefox for Android by using a pairing link from Firefox for Desktop. "Scan" refers to scanning the QR code displayed on the computer. -->
+  <string name="nova_onboarding_sync_pairing_title">Skannaðu til að ljúka pörun við tölvuna þína</string>
+  <!-- Body of the onboarding pairing card. Provides troubleshooting instructions when the QR code is not being displayed on the pairing computer. The "firefox.com/pair" URL should not be translated or edited. Bold tags should be preserved. -->
+  <string name="nova_onboarding_sync_pairing_body"><![CDATA[Enginn QR-kóði? Farðu á <b>firefox.com/pair</b> í tölvunni þinni.]]></string>
+  <!-- Primary button of the onboarding pairing card. Opens the camera to scan the pairing QR code. -->
+  <string name="nova_onboarding_sync_pairing_scan_button">Skannaðu pörunarkóða</string>
+  <!-- Secondary button of the onboarding pairing card. Opens the Mozilla account sign-in page. -->
+  <string name="nova_onboarding_sync_pairing_email_button">Skráðu inn með tölvupóstfangi</string>
   <!-- Marketing onboarding title. -->
   <string name="nova_onboarding_marketing_title">Hjálpumst að við að byggja upp betra internet</string>
   <!--
@@ -749,6 +771,8 @@
   <string name="preferences_search">Leita</string>
   <!-- Preference for settings related to Search engines -->
   <string name="preferences_search_engines">Leitarvélar</string>
+  <!-- Settings item that adds the Firefox search widget to the device's home screen (tapping it opens the confirmation dialogue) -->
+  <string name="preferences_search_widget_in_home_screen">Bæta leitarviðmótshluta á upphafsskjá</string>
   <!-- Preference for settings related to Search engines suggestions -->
   <string name="preferences_search_engines_suggestions">Tillögur frá leitarvélum</string>
   <!-- Preference Category for settings related to Search address bar -->
@@ -836,6 +860,8 @@
   <string name="preferences_toolbar_select_shortcut">Veldu flýtileið</string>
   <!-- Title of a menu option allowing to change the shortcut button shown in the toolbar -->
   <string name="toolbar_shortcut_menu_edit_option">Breyta flýtileið</string>
+  <!-- Preference category for menu customization -->
+  <string name="preferences_menu">Valmynd</string>
   <!-- Preference for gestures based actions -->
   <string name="preferences_gestures">Bendingar</string>
   <!-- Preference for settings related to visual options -->
@@ -997,6 +1023,18 @@
   <!-- Toast shown after confirming the custom extension collection configuration -->
   <string name="toast_customize_extension_collection_done">Forritsaukasafni þínu hefur verið breytt. Slekk á forritinu til að innleiða breytingar…</string>
   <!--
+    Add-on removal confirmation dialog
+
+    Title of confirmation dialog. Displayed when uninstalling an extension. %1$s is the name of the extension (for example: Firefox Relay).
+  -->
+  <string name="addon_remove_dialog_title">Fjarlægja %1$s?</string>
+  <!-- Body of confirmation dialog. Displayed when uninstalling an extension. -->
+  <string name="addon_remove_dialog_body">Þetta fjarlægir forritsaukann og stillingar hans af þessu tæki.</string>
+  <!-- Primary button on confirmation dialog. Tapping it uninstalls the selected extension. -->
+  <string name="addon_remove_dialog_confirm">Fjarlægja</string>
+  <!-- Secondary button on confirmation dialog. Tapping cancels the process of uninstalling the extension and closes the dialog window. -->
+  <string name="addon_remove_dialog_cancel">Hætta við</string>
+  <!--
     Customize Home
 
     Title for the customize home screen section with privacy report.
@@ -1021,6 +1059,8 @@
   <string name="browser_menu_customize_homepage">Sérsníða upphafssíðu</string>
   <!-- Title for the customize home screen section with sponsored shortcuts. -->
   <string name="customize_toggle_contile">Kostaðar flýtileiðir</string>
+  <!-- Label for the Customize Home preference toggle that shows or hides the Wrexham widget on the homepage. The widget shows matches and scores for the Wrexham AFC football club, which is a football club from Wrexham, Wales. “Wrexham AFC” is the club’s name. Use the name the club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”. -->
+  <string name="customize_toggle_wrexham_widget">Wrexham-viðmótshluti</string>
   <!--
     Wallpapers
 
@@ -1157,6 +1197,12 @@
   <string name="preferences_manage_account_summary">Breyttu lykilorðinu þínu, sýslaðu með gagnasafnið þitt eða eyddu reikningnum þínum</string>
   <!-- Preference for triggering sync -->
   <string name="preferences_sync_now">Samstilla núna</string>
+  <!-- Sync preferences - Title of the error message displayed if syncing fails -->
+  <string name="account_sync_error_title">Tókst ekki að samstilla gögnin þín</string>
+  <!-- Sync preferences - Body of the sync error message. %1$s is the date of the last successful sync. -->
+  <string name="account_error_last_sync">Seinasta samstilling: %1$s</string>
+  <!-- Sync preferences - Body of the sync error message. Displayed after "Last sync:" (account_error_last_sync) instead of a date, when the account has never successfully synced in the past. -->
+  <string name="account_error_never_synced">aldrei</string>
   <!-- Preference category for sync -->
   <string name="preferences_sync_category">Velja hvað á að samstilla</string>
   <!-- Preference category for sync controls -->
@@ -2576,8 +2622,12 @@
   <string name="preference_summary_delete_browsing_data_on_quit_2">Eyðir vafragögnum sjálfvirkt þegar þú ýtir á \"Hætta\" í aðalvalmyndinni</string>
   <!-- Title text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_title">Tímabil sem á að hreinsa</string>
+  <!-- Title of the confirmation dialog shown when the user deletes history. The dialog lets users pick a time range to delete. -->
+  <string name="delete_history_prompt_title_2">Eyða ferli?</string>
   <!-- Body text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_body_2">Fjarlægir vafurferil (þar á meðal feril sem samstilltur er úr öðrum tækjum)</string>
+  <!-- Message of the confirmation dialog shown when the user deletes history. History is also deleted on the user's other synced devices. %s is the name of the app (for example "Firefox"). -->
+  <string name="delete_history_prompt_body_3">Þetta fjarlægir vafurferil af %s, þar á meðal feril sem samstilltur er úr öðrum tækjum.</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for the last hour. -->
   <string name="delete_history_prompt_button_last_hour">Síðustu klukkustund</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for today and yesterday. -->
@@ -2586,6 +2636,8 @@
   <string name="delete_history_prompt_button_everything">Allt</string>
   <!-- Dialog message to the user asking to delete browsing data. %s is the name of the app (for example "Firefox"). -->
   <string name="delete_browsing_data_prompt_message_3">%s mun eyða völdum vafragögnum.</string>
+  <!-- Message of the confirmation dialog shown when the user deletes the browsing data selected in the "Delete browsing data" settings. -->
+  <string name="delete_browsing_data_prompt_message_4">Eyða völdum vafurgögnum?</string>
   <!-- Text for the cancel button for the data deletion dialog -->
   <string name="delete_browsing_data_prompt_cancel">Hætta við</string>
   <!-- Text for the allow button for the data deletion dialog -->
