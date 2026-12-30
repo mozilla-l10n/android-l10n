@@ -3156,6 +3156,8 @@
   <string name="saved_logins_menu_dropdown_chevron_icon_content_description_2">Menú para ordenar contraseñas</string>
   <!-- Label for button to import passwords from file. -->
   <string name="passwords_import_menu_button">Importar desde un archivo</string>
+  <!-- Snackbar message shown when password import finished successfully -->
+  <string name="passwords_import_snackbar_success">Contraseñas importadas</string>
   <!-- Snackbar message shown when password import fails (general error, no specific reason provided) -->
   <string name="passwords_import_snackbar_failure_general">No se pudieron importar las contraseñas. Intenta de nuevo.</string>
   <!-- Snackbar message shown when password import fails when the format of the import file is not supported -->
@@ -4174,6 +4176,51 @@
   -->
   <string name="protections_dashboard_tracker_category_no_details">%1$s ahora registra los dominios donde se han bloqueado rastreadores. A medida que navegas, aparecerán aquí.</string>
   <!--
+    Protections dashboard - Category details (empty state) for fingerprinters. Message displayed when no domains of known fingerprinters have been recorded. Domains of suspected fingerprinters are never recorded, but they are included in the number of blocked fingerprinters.
+    %1$s is the app name (for example, "Firefox").
+  -->
+  <string name="protections_dashboard_fingerprinters_no_details">%1$s muestra aquí los dominios que bloquea porque son rastreadores de identidad digital conocidos. También se contabilizan los presuntos rastreadores de identidad digital, pero sus dominios no se registran.</string>
+  <plurals name="protections_dashboard_blocked_cross_site_cookies">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked cross-site tracking cookies.
+      %1$d is the number of blocked cross-site tracking cookies.
+    -->
+    <item quantity="one">Se bloqueó %1$d cookie de rastreo entre sitios</item>
+    <item quantity="other">Se bloquearon %1$d cookies de rastreo entre sitios</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_social_media_trackers">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked social media trackers.
+      %1$d is the number of blocked social media trackers.
+    -->
+    <item quantity="one">Se bloqueó %1$d rastreador de redes sociales</item>
+    <item quantity="other">Se bloquearon %1$d rastreadores de redes sociales</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_fingerprinters">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked fingerprinters.
+      %1$d is the number of blocked fingerprinters.
+    -->
+    <item quantity="one">Se bloqueó %1$d rastreador de identidad digital</item>
+    <item quantity="other">Se bloquearon %1$d rastreadores de identidad digital</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_tracking_content">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked tracking content.
+      %1$d is the number of blocked tracking content items.
+    -->
+    <item quantity="one">Se bloqueó %1$d contenido de rastreo</item>
+    <item quantity="other">Se bloquearon %1$d contenidos de rastreo</item>
+  </plurals>
+  <plurals name="protections_dashboard_blocked_cryptominers">
+    <!--
+      Protections dashboard - Category details. Title displayed above the list of domains where Firefox blocked cryptominers.
+      %1$d is the number of blocked cryptominers.
+    -->
+    <item quantity="one">Se bloqueó %1$d criptominero</item>
+    <item quantity="other">Se bloquearon %1$d criptomineros</item>
+  </plurals>
+  <!--
     Description text for a dialog confirming whether the user wants to delete all data for current site.
     %s is a placeholder for the base domain of website.
   -->
@@ -4197,6 +4244,8 @@
   <string name="connection_security_panel_verified_by">Verificado por %s</string>
   <!-- Content description (not visible, for screen readers etc.) for the handle used to drag the protections dashboard to the bottom of the screen and close it. -->
   <string name="tracker_protections_dashboard_close_handlebar_content_description">Cerrar panel de control</string>
+  <!-- Button in the protections dashboard. Tapping it opens a screen where the user can confirm they want to delete all past cookies and site data. -->
+  <string name="tracker_protections_dashboard_clear_cookies_and_site_data">Limpiar cookies y datos del sitio</string>
   <!--
     Text for the connection security panel when the site uses a QWAC.
     %s is a placeholder for the organization for which the certificate was issued.
