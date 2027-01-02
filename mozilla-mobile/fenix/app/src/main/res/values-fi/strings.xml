@@ -159,6 +159,8 @@
   <string name="recent_tabs_show_all">Näytä kaikki</string>
   <!-- Text for button in synced tab card that opens synced tabs tray -->
   <string name="recent_tabs_see_all_synced_tabs_button_text">Näytä kaikki synkronoidut välilehdet</string>
+  <!-- Text for the button in Synced tabs banner, displayed on the homepage. Tapping it opens the list of tabs open on the user's other devices. -->
+  <string name="recent_tabs_view_open_tabs_from_other_devices">Näytä avoimet välilehdet muilta laitteilta</string>
   <!-- Accessibility description for device icon used for recent synced tab -->
   <string name="recent_tabs_synced_device_icon_content_description">Synkronoidut laitteet</string>
   <!-- Text for the dropdown menu to remove a recent synced tab from the homescreen -->
@@ -190,6 +192,12 @@
   <string name="customize_menu">Mukauta valikkoa</string>
   <!-- Alert message shown in the "Customize menu" screen when the user tries to hide a menu section which cannot be hidden. -->
   <string name="customize_menu_cannot_hide_section">Tätä osiota ei voi piilottaa</string>
+  <!-- Title of the screen where the user chooses which items of a menu section are shown in the menu and in which order. -->
+  <string name="edit_menu_items">Muokkaa valikkokohteita</string>
+  <!-- Alert message shown in the "Edit menu items" screen when the user tries to move the Extensions item inside the "More" section, which is not supported. For "Extensions" use the term in browser_menu_extensions and for "More" use the term in browser_menu_more_settings, for consistency. -->
+  <string name="edit_menu_items_extensions_cannot_be_moved_into_more">Laajennuksia ei voi siirtää “Lisää”-osioon</string>
+  <!-- Alert message shown in the "Edit menu items" screen when the user tries to hide the last item shown in a menu section, which would leave the section empty. -->
+  <string name="edit_menu_items_section_cannot_be_empty">Osio ei voi olla tyhjä</string>
   <!-- Alert message shown in the "Edit menu items" screen when the user tries to hide an item of the browser menu which cannot be hidden. -->
   <string name="edit_menu_items_item_cannot_be_hidden">Tätä valikkopainiketta ei voi piilottaa</string>
   <!-- Customize menu screen - Accessibility description - name of the menu section that groups the Back, Forward, Share and Refresh buttons. Read aloud after "Section", followed by the button names ("Section “Page controls”: Back, Forward, Share, Refresh"). -->
@@ -303,6 +311,8 @@
   <string name="browser_close_main_menu_handlebar_content_description">Sulje valikko</string>
   <!-- Content description (not visible, used by screen readers, etc.) for the heading of the menu opened from the customize menu screen to preview pending changes. It is read before the menu items. The items are shown for preview only and do nothing when tapped. -->
   <string name="browser_menu_preview_heading_content_description">Valikon esikatselu. Kohteita ei voi aktivoida tässä.</string>
+  <!-- Content description (not visible, for screen readers etc.) for the handle that can be dragged or double-tapped to close the custom menu preview panel. -->
+  <string name="browser_close_custom_menu_preview_handlebar_content_description">Sulje mukautetun valikon esikatselu</string>
   <!-- Content description (not visible, for screen readers etc.) for bottom sheet handlebar custom tab menu. -->
   <string name="browser_custom_tab_menu_handlebar_content_description">Sulje mukautetun välilehden valikko</string>
   <!-- URL bar indicator shown on a cached version of the website, when the tab is reloading, but the content is not live yet -->
@@ -347,6 +357,8 @@
   <string name="browser_menu_default_banner_button">Aseta oletukseksi</string>
   <!-- Title text in a banner displayed within the menu to promote the customize menu feature. -->
   <string name="browser_menu_customize_banner_title">Sinulle soveltuva valikko</string>
+  <!-- Subtext in a banner within the menu to promote the customize menu feature. -->
+  <string name="browser_menu_customize_banner_subtitle">Muuta järjestystä tai piilota kohteet, joita et käytä.</string>
   <!-- Label of the button in a banner within the menu to promote the customize menu feature. Tapping it opens the screen where the user can customize the menu. -->
   <string name="browser_menu_customize_banner_button">Mukauta valikkoa</string>
   <!--
@@ -1191,10 +1203,18 @@
   <string name="account_error_last_sync">Viimeisin synkronointi: %1$s</string>
   <!-- Sync preferences - Body of the sync error message. Displayed after "Last sync:" (account_error_last_sync) instead of a date, when the account has never successfully synced in the past. -->
   <string name="account_error_never_synced">ei koskaan</string>
+  <!-- Sync preferences - Link button in the sync error message. Clicking it retries syncing. -->
+  <string name="account_sync_error_retry">Yritä uudestaan</string>
   <!-- Preference category for sync -->
   <string name="preferences_sync_category">Valitse mitä synkronoidaan</string>
   <!-- Preference category for sync controls -->
   <string name="preferences_category_sync">Synkronoidut tiedot</string>
+  <!-- Title of the section in account settings that lists the types of data (bookmarks, history, passwords...) the user can choose to sync. These choices only apply to the current device. -->
+  <string name="preferences_category_sync_2">Hallinnoi laitteelle synkronoitavia asioita</string>
+  <!-- Body of the sync update banner in account settings. Explains that the user's sync preferences affect only the current device. -->
+  <string name="per_device_sync_notice_message">Synkronointiasetuksesi koskevat nyt vain tätä laitetta.</string>
+  <!-- Link in the sync update banner that opens a support page about how Sync choices work across devices. -->
+  <string name="per_device_sync_notice_learn_more">Lue lisää</string>
   <!-- Preference title for the toggle that allows user to turn sync on or off for the device they are on -->
   <string name="preferences_enable_sync_title">Synkronoi tämä laite</string>
   <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is on. -->
@@ -2151,6 +2171,8 @@
   <string name="unsubmitted_crash_dialog_learn_more">Lue lisää</string>
   <!-- Unsubmitted crash dialog button to open a web page with more details on the feature and privacy policy -->
   <string name="unsubmitted_crash_requested_by_devs_learn_more">Lue lisää</string>
+  <!-- Unsubmitted crash dialog button to open a web page with more details on the feature and privacy policy, displayed in all capital letters. -->
+  <string name="unsubmitted_crash_requested_by_devs_learn_more_2">LUE LISÄÄ</string>
   <!--
     Bookmarks
 
@@ -2648,6 +2670,8 @@
   <string name="preference_summary_delete_browsing_data_on_quit_2">Poistaa automaattisesti selaustiedot, kun valitset \"Lopeta\" päävalikosta</string>
   <!-- Title text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_title">Tyhjennettävä aikajakso</string>
+  <!-- Title of the confirmation dialog shown when the user deletes history. The dialog lets users pick a time range to delete. -->
+  <string name="delete_history_prompt_title_2">Poistetaanko historia?</string>
   <!-- Body text of a delete browsing data dialog. -->
   <string name="delete_history_prompt_body_2">Poistaa historian (mukaan lukien muista laitteista synkronoitu historia)</string>
   <!-- Radio button in the delete browsing data dialog to delete history items for the last hour. -->
